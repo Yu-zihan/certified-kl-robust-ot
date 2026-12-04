@@ -4,7 +4,7 @@ Code accompanying *Certified Bounds for KL-Constrained Robust Optimal Transport
 via ϵ-Contamination Sets*. Software version: **0.5.0**.
 
 The implementation constructs linear vacuous (LV) inner and outer approximations
-of reverse-KL ambiguity sets, computes lower and upper transport bounds using
+of KL ambiguity sets, computes lower and upper transport bounds using
 augmented balanced OT, and uses these bounds to screen compatibility decisions.
 Throughout the code, KL is oriented as `KL(nominal || candidate)`.
 
