@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.mplconfig/
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+.coverage
+htmlcov/
+build/
+dist/
+*.partial
+lv_paper_release.zip
+lv_open_source_release*.zip
+run_outputs/

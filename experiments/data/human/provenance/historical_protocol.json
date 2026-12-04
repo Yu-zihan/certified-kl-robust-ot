@@ -1,0 +1,65 @@
+{
+  "annotation_names": {
+    "aggre_label": "Aggregate",
+    "random_label1": "Random 1",
+    "worse_label": "Worst"
+  },
+  "annotations": [
+    "aggre_label",
+    "random_label1",
+    "worse_label"
+  ],
+  "base": "experiments/cifar_batch_audit/cifar10n/results",
+  "base_hashes": {
+    "calibration_batch_ids.npz": "56f146444103300419de99ee2ebc75998c9d1f436a7e013bb76733a84680b4e7",
+    "calibration_kl.csv.gz": "2ffecb580ed75b0374646f7cf078d744a62cb273b938da04cdd20d91f02db548",
+    "geometry.npz": "1a165f98d106cf8faef0001bec7f13047ecd11eb7f40f6a99f2812b6f69428b2",
+    "inputs.csv.gz": "f4ab53f9a2f22a00e45e3452c712d2258565c73dd34557b97d32e123194b8bed",
+    "protocol.json": "b91f14d7536306885bb6162b5f977b81440aa64d65cff9468855b5350396f926",
+    "radii.csv": "176134926decfb3897822372b393e605832fd219b03402a817550c40bf540b00",
+    "split_ids.npz": "6cd8d39a8634bbc82491d7171f0197775f53cb83eb32a7d86cdd51cce01f1364",
+    "test_batch_ids.npz": "a20640534e70701388af04b4021f5af4c09c8917cd05cfc13ae34bd196555451",
+    "validation_batch_ids.npz": "51e8c016dbc7b67a9b7d0b6cbac95aaaea5007a4134839f6487cb987e7f89c87",
+    "validation_threshold.csv": "39bedf8cf454215672d1379d0c7805c0b51b2df7bc4b592d99f4fb485d5383f0"
+  },
+  "blocks": 5,
+  "calibration_batches_per_n": 2440,
+  "calibration_sha256": "99f86dd32997e8492f6de63c7d7ce763fce06a408cd259646b8821214cc69e21",
+  "compositions": 61,
+  "design": "Original Random 1 primary retained with Aggregate and Worst; annotation comparison added after historical results, fixed before fresh timing; direct human labels, no synthetic generation or test retuning",
+  "geometry_sha256": "1a165f98d106cf8faef0001bec7f13047ecd11eb7f40f6a99f2812b6f69428b2",
+  "guarantee": "Empirical coverage/detection; no finite-sample confidence guarantee",
+  "h": 0.01139140189827728,
+  "input_sha256": "f58c2f7f366dff2283781647c9fb4f739dbd53e72fe9cfd8d1e0d99ca3067390",
+  "labels_sha256": "be0540029bef4278fb52f58861a17d2a78068f9b4329d6f126b354c01dfab2cf",
+  "methods": [
+    "full",
+    "kl_basic",
+    "kl_basic_lv"
+  ],
+  "n_values": [
+    100,
+    500,
+    1000
+  ],
+  "original_primary": "random_label1",
+  "radii_sha256": "e6ac6c5dd8cfb4106e4716181a9368c0f3b9f32f17cba8c580db609cdea9156e",
+  "rows": 10980,
+  "rows_per_annotation": 3660,
+  "source_hashes": {
+    "experiments/cifar_batch_audit/cifar10n/compute.py": "a0a2ed8c85f6ab784f5cfe1e71de5c193779cd10429159e17ab0c191fcac3da7",
+    "experiments/cifar_batch_audit/cifar10n/config.py": "177fd5d5fa49ef94dedd0087d2ec4ad871e442a373dff1ed172e914b6201da37",
+    "human_compute": "22ad55735fb63b43c935057cb464ece41df9ce7289b0f1759e64a39413682a0f",
+    "src/lv_paper/__init__.py": "fae0dc4a0649f968ea6095c434380fa6e8bc255800181e0393f55acabf1b7b27",
+    "src/lv_paper/atoms.py": "731e4bb80c51971cac0561667ec99f1f28024c68d5f6aff7a94421d3ce3dd761",
+    "src/lv_paper/calibration.py": "86aade2407609660dfca26fba7f1f4e73724bc14b896743cfa7fa5fc274b0fc9",
+    "src/lv_paper/entropic.py": "b24011e9c2ce71ee646fb48d74284ed360d9be04530b9b49e764e2688cf642ab",
+    "src/lv_paper/penalized.py": "3e3dd87df828abc6b56fe56981b295cd9288d2acaa2689ce543fdcd9e99fe3cd",
+    "src/lv_paper/reverse_kl.py": "dd3c70ccc5839f096e88d8c95cd56888fdd5ae5795a4d8bacbcb1e7102358c73",
+    "src/lv_paper/screening.py": "04153f71a917896a1680bffea42502045d4745aac8be41dea037417e7a194970",
+    "src/lv_paper/solvers.py": "494e6367a93acbc826ed88c93921f1e007e41533198d03924fa55f14cb91f75e",
+    "src/lv_paper/transport.py": "aaf0b297d8ca58b3d4990d742139a076d13c8e38cf63548bb42b5c6e02786482"
+  },
+  "test_trials": 20,
+  "threshold": "Pooled 95th percentile of 300 independent-role clean null validation costs; multinomial validation, fixed test counts"
+}

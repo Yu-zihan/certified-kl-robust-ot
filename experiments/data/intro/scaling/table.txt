@@ -1,0 +1,18 @@
+Times are seconds; cells show median over fully verified seeds (verified/total seeds).
+Partial-group medians are conditional on verified seeds and appear as separate open markers in the figure.
+Speedups are medians of paired per-seed ratios; brackets give the number of pairs.
+
+| Distribution | K | OT (POT) | OT (CVXPY) | ROT (CVXPY) | ROT / OT (POT) | ROT / OT (CVXPY) |
+|---|---:|---:|---:|---:|---:|---:|
+| Shifted Gaussian | 20 | 0.0001592 (5/5) | 0.003596 (5/5) | 0.006732 (5/5) | 43.39 [5] | 1.889 [5] |
+| Gaussian mixture | 20 | 0.0001522 (5/5) | 0.003686 (5/5) | 0.006174 (5/5) | 44.66 [5] | 1.701 [5] |
+| Shifted Gaussian | 40 | 0.0001969 (5/5) | 0.008543 (5/5) | 0.03057 (5/5) | 153.2 [5] | 3.578 [5] |
+| Gaussian mixture | 40 | 0.0002067 (5/5) | 0.009172 (5/5) | 0.0258 (5/5) | 120.9 [5] | 2.501 [5] |
+| Shifted Gaussian | 80 | 0.0004316 (5/5) | 0.03964 (5/5) | 0.1218 (5/5) | 264.8 [5] | 2.616 [5] |
+| Gaussian mixture | 80 | 0.0004152 (5/5) | 0.0377 (5/5) | 0.106 (5/5) | 223 [5] | 2.811 [5] |
+| Shifted Gaussian | 160 | 0.001315 (5/5) | 0.2096 (5/5) | 0.373 (5/5) | 268.1 [5] | 1.783 [5] |
+| Gaussian mixture | 160 | 0.001272 (5/5) | 0.1963 (5/5) | 0.3771 (5/5) | 315.4 [5] | 1.959 [5] |
+| Shifted Gaussian | 320 | 0.005634 (5/5) | 1.167 (5/5) | 2.952 (5/5) | 505.9 [5] | 2.442 [5] |
+| Gaussian mixture | 320 | 0.005306 (5/5) | 1.118 (5/5) | 2.775 (5/5) | 462.6 [5] | 2.461 [5] |
+| Shifted Gaussian | 640 | 0.02354 (5/5) | 10.18 (5/5) | 22.25 (5/5) | 915.4 [5] | 2.086 [5] |
+| Gaussian mixture | 640 | 0.02259 (5/5) | 10.05 (5/5) | 13.2 (5/5) | 584.3 [5] | 1.416 [5] |

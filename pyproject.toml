@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lv-paper"
+version = "0.5.0"
+description = "LV inner and outer certificates for KL-budgeted optimal transport"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "LV contributors"}]
+dependencies = [
+    "numpy",
+    "scipy",
+    "POT",
+]
+
+[project.optional-dependencies]
+reference = ["cvxpy", "clarabel"]
+experiments = ["cvxpy", "clarabel", "pandas", "matplotlib", "threadpoolctl"]
+features = ["torch", "torchvision", "Pillow"]
+dev = ["build"]
+
+[tool.setuptools]
+packages = ["src"]

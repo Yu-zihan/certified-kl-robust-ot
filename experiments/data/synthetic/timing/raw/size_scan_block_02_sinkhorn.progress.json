@@ -1,0 +1,11 @@
+{
+  "suite": "size_scan",
+  "method": "sinkhorn",
+  "block": 2,
+  "completed": 4000,
+  "expected": 4000,
+  "accepted": 4000,
+  "unresolved": 0,
+  "measured_seconds": 1403.481100014178,
+  "wall_seconds": 1404.926747166959
+}

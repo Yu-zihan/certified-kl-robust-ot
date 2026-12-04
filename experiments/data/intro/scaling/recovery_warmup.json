@@ -1,0 +1,46 @@
+{
+  "method": "rot_clarabel",
+  "rho_source": 0.01,
+  "rho_target": 0.01,
+  "certified": true,
+  "status": "optimal",
+  "failure": "",
+  "attempts": 1,
+  "setup_runtime": 0.0004824589705094695,
+  "solve_wall_runtime": 0.008011917001567781,
+  "solver_runtime": 0.003866293,
+  "compilation_runtime": 0.0037500858306884766,
+  "validation_runtime": 8.679099846631289e-05,
+  "raw_primal_within_tolerance": true,
+  "lower": 0.09937063987809222,
+  "upper": 0.09937064255955372,
+  "gap": 2.681461497289206e-09,
+  "source_kl": 0.009999999912846447,
+  "target_kl": 0.00999999987860959,
+  "value": 0.09937064121882297,
+  "runtime": 0.008584333991166204,
+  "runtime_before_validation": 0.00849437597207725,
+  "attempt_log": [
+    {
+      "attempt": 1,
+      "options": {
+        "min_switch_step_length": 0.01,
+        "min_terminate_step_length": 1e-08
+      },
+      "warnings": [],
+      "raw_status": "optimal",
+      "iterations": 31,
+      "solve_wall_runtime": 0.008011917001567781,
+      "raw_mass": 0.9999999999918892,
+      "raw_mass_residual": 8.110845328701544e-12,
+      "raw_min": 0.0,
+      "raw_max": 0.049199645092840874,
+      "raw_finite": true,
+      "raw_source_kl": 0.009999999920957292,
+      "raw_target_kl": 0.009999999886720432,
+      "raw_constraint_residual": -7.904270814262926e-11,
+      "raw_primal_within_tolerance": true,
+      "gap": 2.681461497289206e-09
+    }
+  ]
+}

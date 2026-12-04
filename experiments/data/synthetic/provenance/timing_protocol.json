@@ -1,0 +1,69 @@
+{
+  "study": "Current sharp, strict checked synthetic rerun",
+  "suites": {
+    "size_scan": 4000,
+    "weight_geometry": 9000
+  },
+  "unique_mathematical_conditions": 12000,
+  "overlapping_design_rows": 1000,
+  "blocks": 3,
+  "methods": [
+    "exact",
+    "lp",
+    "sinkhorn"
+  ],
+  "inner": "sharp",
+  "outer": "recentered coordinate reverse-KL minima",
+  "kl_orientation": "D_KL(nominal || optimized marginal)",
+  "tau": 0.001,
+  "max_iter": 5000,
+  "stop_thr": 1e-10,
+  "exact_acceptance": "Finite lower <= upper; gap in [0, 2e-7]; existing feasibility and primal/dual checks",
+  "comparison_tolerance": 2e-07,
+  "exact_options": {
+    "solver": "CLARABEL",
+    "warm_start": false,
+    "max_iter": 700,
+    "tol_gap_abs": 2e-10,
+    "tol_gap_rel": 2e-10,
+    "tol_feas": 2e-10
+  },
+  "exact_retries": [
+    {},
+    {
+      "max_step_fraction": 0.9
+    },
+    {
+      "equilibrate_enable": false
+    }
+  ],
+  "model_reuse": "Exact constructs once per original cost/weights/mode, then scans all 25 original budgets. Construction included in totals and allocated equally across the 25 table rows.",
+  "timing": "One native thread; serial fresh process per suite/method/block; same within-block query order. Includes method construction, LV roots, both transport endpoints, numerical correction/certification, Exact retries. Excludes imports, independent warmups, common input loading, output/plan IO and offline audits.",
+  "caches": "Clear scalar roots after independent warmups; retain existing 4096-entry caches within each method's full scan. Methods do not share caches or solved results.",
+  "missing": "Retain all unaccepted references, failed calls and iteration-limit-certified SH endpoints; no filtering or tuning by outcomes.",
+  "quality": "Fresh reference brackets; report contradictions separately from whole-reference containment and midpoint diagnostics; no artificial threshold is introduced.",
+  "source_snapshot": {
+    "src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+    "src/atoms.py": "32d15a4fad2bafae9b061cc4c77ae1cfd6258d097365547f554974b3efb0394e",
+    "src/calibration.py": "e11128988759478ec068f94aba8f18f3ec14ff1668822a0a9c003157f74a2cd1",
+    "src/entropic.py": "736835a6a2759805e95ed13851d3658524e84597c0148b40767ea7c73892509f",
+    "src/lv.py": "4ea0d58b5c14ee67a7f9b7ee96482a249801382e90a8f291fbad70f36b8a1a6d",
+    "src/penalized.py": "b3e5c5ddfbe06fdaab69f68ec561ed214593a44dd37d934c26ba1ad47b61682f",
+    "src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+    "src/screening.py": "f2adb51eb2c8021b9decc1f07b69a997b47111c51f8899e7de5db5078729a958",
+    "src/transport.py": "e768dfdbabd24ef59c8b6d562f45f052d6301db48318db88e1723cd1d4bce6a9"
+  },
+  "actual_lv_module": "/Users/yzh/Desktop/Code/Python/LV/synthetic_sharp_rerun_20261018/repository/src/lv.py",
+  "versions": {
+    "numpy": "2.4.1",
+    "scipy": "1.17.0",
+    "cvxpy": "1.8.1",
+    "clarabel": "0.11.1",
+    "POT": "0.9.6.post1",
+    "pandas": "3.0.1",
+    "matplotlib": "3.10.8"
+  },
+  "python": "3.14.2 | packaged by Anaconda, Inc. | (main, Dec 19 2025, 11:42:52) [Clang 20.1.8 ]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "driver_sha256": "a3915cb815a99c3694637bbf6ea342f468d91f61b3b45086d1a5d77060295744"
+}

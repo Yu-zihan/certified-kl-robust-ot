@@ -1,0 +1,53 @@
+{
+  "complete_calls": 3000,
+  "independent_review": "passed",
+  "fixed_points_per_dataset": 160,
+  "counts": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "post_timing_changes": {
+    "experiments/comparison_scaling/plot.py": "Linear cumulative runtime curves; vertical arrows connect OT(POT) to ROT(CVXPY) at N=100 and are labeled with ratios of unrounded median totals. Same-backend ratios are documented in the caption."
+  },
+  "original_release_files_changed": [
+    "README.md"
+  ],
+  "added_release_files": [
+    "experiments/comparison_scaling/plot.py",
+    "experiments/comparison_scaling/run.py"
+  ],
+  "maximum_gap": 1.3385801322929325e-07,
+  "accepted_gap_tolerance": 2e-07,
+  "solver_attempts": 3035,
+  "external_fallback_calls": 0,
+  "final_plot_sha256": "206923cf62eb9eb3e30e267d873259eaed26423cf8fc2c4c23f3e0df0b9452c1",
+  "final_pdf_sha256": "12e580332c83679febceb897200ba2320c25f97a4bdfd43489360e252b4e97ef",
+  "median_total_gap_at_N100_seconds": {
+    "shifted_gaussian": 39.51135650312062,
+    "gaussian_mixture": 44.48173062968999
+  },
+  "experiment_rerun_for_linear_plot": false,
+  "ratios_of_median_totals_at_N100": {
+    "shifted_gaussian": {
+      "ROT_CVXPY_over_OT_POT": 257.18097420609706,
+      "ROT_CVXPY_over_OT_CVXPY": 2.031727961419488
+    },
+    "gaussian_mixture": {
+      "ROT_CVXPY_over_OT_POT": 303.4031842058094,
+      "ROT_CVXPY_over_OT_CVXPY": 2.386405746826808
+    }
+  },
+  "experiment_rerun_for_ratio_plot": false,
+  "experiment_rerun_for_ratio_arrows": false
+}

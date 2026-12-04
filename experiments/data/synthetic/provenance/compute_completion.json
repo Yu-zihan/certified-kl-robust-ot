@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "blocks": 1,
+  "expected_raw_files": 48,
+  "source_unchanged": true,
+  "method_conditions": 39000,
+  "wall_seconds": 1522.4433582500205,
+  "note": "Concurrent timings are not a speed comparison."
+}

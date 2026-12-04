@@ -1,0 +1,29 @@
+{
+  "method": "screen",
+  "block": 0,
+  "cases": 44000,
+  "smoke": false,
+  "accepted": 44000,
+  "unaccepted": 0,
+  "method_seconds": 10.219260512443725,
+  "raw_sha256": "4afb192d07336ddc429906f651289e95d0e4628769ccdf1072b6defcebcc5380",
+  "protocol_sha256": "7e9594905d955432560b47e492369ac299bddee5af84178b2755b4ae880a3d9e",
+  "source_hashes": {
+    "src/penalized.py": "b3e5c5ddfbe06fdaab69f68ec561ed214593a44dd37d934c26ba1ad47b61682f",
+    "src/entropic.py": "736835a6a2759805e95ed13851d3658524e84597c0148b40767ea7c73892509f",
+    "src/transport.py": "e768dfdbabd24ef59c8b6d562f45f052d6301db48318db88e1723cd1d4bce6a9",
+    "src/lv.py": "4ea0d58b5c14ee67a7f9b7ee96482a249801382e90a8f291fbad70f36b8a1a6d",
+    "src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+    "src/screening.py": "f2adb51eb2c8021b9decc1f07b69a997b47111c51f8899e7de5db5078729a958",
+    "src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+    "src/atoms.py": "32d15a4fad2bafae9b061cc4c77ae1cfd6258d097365547f554974b3efb0394e",
+    "src/calibration.py": "e11128988759478ec068f94aba8f18f3ec14ff1668822a0a9c003157f74a2cd1",
+    "experiments/cifar_batch_audit/cifar10n/compute.py": "27fe68e8ca75628b6a456a00abbf630144f9d65cf3ab5e349eb2fc241a35137b",
+    "experiments/cifar_batch_audit/cifar10n/config.py": "177fd5d5fa49ef94dedd0087d2ec4ad871e442a373dff1ed172e914b6201da37",
+    "experiments/cifar_batch_audit/cifar10n/inputs.py": "93a79d738dffd0e4b175e227777b38d7b28811ad1e027a4d5c169f3c50655c8a",
+    "experiments/cifar_batch_audit/cifar10n/reporting.py": "b3703f6efef0fa78d4b1bf0e880e882442b6694743b2f83052558b9b12bf684a",
+    "AGENTS.md": "58e9ee15ae5be450c38446fa0a22c17394430234c6c070a6721a8a9130cfbe07",
+    "pyproject.toml": "fb28a7f19a4f26cb0a2c83fd02a9f8f7c2377f72e0c760a535d59a502e254a98"
+  },
+  "order_sha256": "0a40609c25fe4cfba0db0a53a0daeec4bbc542db8bade77ddc6e4fd1e0c05ae6"
+}

@@ -1,0 +1,98 @@
+{
+  "version": 2,
+  "radius_version": "additive_cp_v1",
+  "K": 5,
+  "ell": 0.02,
+  "m": 500,
+  "delta": 0.05,
+  "delta_sampling": 0.025,
+  "delta_noise": 0.025,
+  "sample_sizes": [
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "noise_rates": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "trials_per_cell": 100,
+  "strengths": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "source_weights": [
+    0.35,
+    0.25,
+    0.18,
+    0.12,
+    0.1
+  ],
+  "classes": [
+    "cat",
+    "dog",
+    "deer",
+    "horse",
+    "automobile"
+  ],
+  "paths": [
+    "cat_to_dog",
+    "cat_to_automobile",
+    "reversed_mixture"
+  ],
+  "baseline": "One shared strength-zero population, not duplicated by path",
+  "target_rule": "a + strength*(a_cat-ell)*(e_destination-e_cat), or (1-strength)*a+strength*reverse(a)",
+  "threshold_rule": "h=0.10*median of off-diagonal entries of the existing fixed C; reference-only illustrative tolerance, not an operationally validated cutoff",
+  "threshold_fraction": 0.1,
+  "reference_pair_cost_median": 0.05718609657052687,
+  "h": 0.005718609657052687,
+  "geometry_source": "data/reference_geometry.npz",
+  "geometry_sha256": "5c3b7243a70b3a6c3623f611f7b2c023585bff703455d74d3166614406d7975f",
+  "global_cost_scale": 1.0,
+  "source_uncertainty": "Known source mixture; rho_source=0",
+  "observations": "Independent clean label sampling and uniform reassignment to another K-1 classes; retain zeros; independent paired calibration per population/trial",
+  "random_stream": "SeedSequence([20261004, population_id, trial, role]); nested N and coupled eta within a trial; independent trials",
+  "radius": "min(t_s/N + log(1-eta_U+eta_U/(K-1)*(1/ell-1)), log(1/ell)); one-sided CP eta_U with delta_eta=delta/2; sampling delta_s=delta/2; API receives only K,N,m,E,ell,delta",
+  "cache_source": "results",
+  "cache_input_hashes": {
+    "inputs.csv.gz": "a5c1f612f6ee26ca603531f3baaff23034d8e7567b1626b6ffb6002b58495f2e",
+    "geometry.npz": "22bc722f8c39b768fd4cefa8e6b8ec27aef264884da83300d6307242a7529ac2",
+    "populations.csv": "0eefad083ce0aa9e421a5498b6dcc3a19ae401f38dff7e248cd658de1463aa62",
+    "populations.json": "279d345eb00627cb7638ae1a1f2ebaec4e09a21ffe60c694027fb64a5673fbff",
+    "paired_label_streams.npz": "71b923c38d9f6af523696aed3b342fc85a2500f4b1f21017227996b7c610d54a"
+  },
+  "calibration_granularity": "One paired calibration stream per population_id/trial, independent of the query stream; error count per population_id/trial/eta shared over N; eta levels coupled through common uniforms and offsets",
+  "decisions": "alarm if lower>h; compatible_explanation if upper<=h; otherwise unresolved. A compatible explanation does not prove the clean population acceptable.",
+  "null": "OT_C(a,pstar)<=h, measured on the frozen class-centroid geometry",
+  "statistical_claim": "Per-batch false alarm <=delta under the calibration assumptions; no time-uniform repeated-monitoring claim",
+  "methods": [
+    "Full Exact",
+    "LV Only",
+    "LV + Exact Refinement"
+  ],
+  "timing": "Fresh independent pipelines per batch, rotated order, one BLAS thread. Includes radius evaluation, radius maps, LV model/OT, exact setup/canonicalization/solves/retries, and decision. Excludes shared cached geometry, labels/input generation, fixed CP/root tables, logging and posthoc audits.",
+  "solver_policy": "Unmodified existing solver/tolerances. Exact threshold decisions use its primal/dual bracket; unresolved numerical boundaries are retained.",
+  "computation_hashes": {
+    "config.py": "2e33baab7034f481ddc28af7016a5e15fc782cc52f089f1df60b6494d1ec4a6f",
+    "compute.py": "25d58f26c56f0ab102c01c061d1173f4fb3d197936ae522cb5c603c133c77acd"
+  },
+  "reuse_hashes": {
+    "src/lv_paper/__init__.py": "fae0dc4a0649f968ea6095c434380fa6e8bc255800181e0393f55acabf1b7b27",
+    "src/lv_paper/atoms.py": "731e4bb80c51971cac0561667ec99f1f28024c68d5f6aff7a94421d3ce3dd761",
+    "src/lv_paper/solvers.py": "494e6367a93acbc826ed88c93921f1e007e41533198d03924fa55f14cb91f75e",
+    "src/lv_paper/reverse_kl.py": "dd3c70ccc5839f096e88d8c95cd56888fdd5ae5795a4d8bacbcb1e7102358c73",
+    "src/lv_paper/transport.py": "aaf0b297d8ca58b3d4990d742139a076d13c8e38cf63548bb42b5c6e02786482",
+    "src/lv_paper/entropic.py": "b24011e9c2ce71ee646fb48d74284ed360d9be04530b9b49e764e2688cf642ab",
+    "src/lv_paper/calibration.py": "86aade2407609660dfca26fba7f1f4e73724bc14b896743cfa7fa5fc274b0fc9",
+    "src/lv_paper/penalized.py": "3e3dd87df828abc6b56fe56981b295cd9288d2acaa2689ce543fdcd9e99fe3cd"
+  }
+}

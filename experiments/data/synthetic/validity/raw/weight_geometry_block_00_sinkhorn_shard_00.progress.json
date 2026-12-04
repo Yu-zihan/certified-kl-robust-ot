@@ -1,0 +1,11 @@
+{
+  "suite": "weight_geometry",
+  "method": "sinkhorn",
+  "block": 0,
+  "completed": 1125,
+  "expected": 1125,
+  "accepted": 1125,
+  "unresolved": 0,
+  "measured_seconds": 967.0924129840569,
+  "wall_seconds": 969.6257335830014
+}

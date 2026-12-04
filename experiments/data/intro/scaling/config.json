@@ -1,0 +1,99 @@
+{
+  "families": [
+    "shifted_gaussian",
+    "gaussian_mixture"
+  ],
+  "sizes": [
+    20,
+    40,
+    80,
+    160,
+    320,
+    640
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rho": 0.01,
+  "sample_count": 1280,
+  "cost_divisor": 64.0,
+  "methods": [
+    "ot_network_simplex",
+    "ot_clarabel",
+    "rot_clarabel"
+  ],
+  "repetition_rule": "3 fresh solves per instance/method for K<=160; 1 otherwise",
+  "solver_tolerance": 2e-10,
+  "checked_gap_tolerance": 2e-07,
+  "solver_max_iter": 700,
+  "requested_allowance": 30.0,
+  "allowance_policy": "soft allowance, may overrun one solver iteration; actual elapsed retained",
+  "unit_mass": true,
+  "orientation": "KL(reference || adjusted)",
+  "transport_entropy": 0.0,
+  "threads": 1,
+  "warm_start": false,
+  "timing": "model setup + first compilation + solve/retries + verification",
+  "scale_marginal_equalities": true,
+  "equality_scale_rule": "1/max(nominal marginal); no change to cost or budgets",
+  "excluded": "imports, one untimed warm-up, data generation, I/O, GC between runs, plotting",
+  "reused_source_hashes": {
+    "atoms.py": "305dddeae60fccd303411e35a86408ab6dbd6df9a1d51ace6880207ef1da3351",
+    "solvers.py": "fc14e021b64123be02e0e905d6a3aee2435411840042c13bc5d131597e9a33a1",
+    "reverse_kl_class_ot.py": "a026de306a4e4923c54dfc3c902d8151ae00551a6213cc10c3aaab97e60aa395",
+    "kth_tips2/transport.py": "bf979f2696323f2701104067e47f42d0de12bb51dd3d34fb7abdc889df1f47ec",
+    "independent_experiments/reverse_kl_lv_certificate/oneside_core.py": "df85dec3cd679b1a0404da4de4de56a658c6c896c7ce78330546179cb0e49f1a"
+  },
+  "recovery": {
+    "options": [
+      {},
+      {
+        "max_step_fraction": 0.9
+      },
+      {
+        "equilibrate_enable": false
+      }
+    ],
+    "max_iter": 700,
+    "requested_allowance": 30.0,
+    "scale_marginal_equalities": false,
+    "checked_gap_tolerance": 2e-07,
+    "solver_tolerance": 2e-10,
+    "policy": "Run only after initial retries fail; add all initial and recovery elapsed times"
+  },
+  "recovery_protocols": [
+    {
+      "options": [
+        {},
+        {
+          "max_step_fraction": 0.9
+        },
+        {
+          "equilibrate_enable": false
+        }
+      ],
+      "max_iter": 700,
+      "requested_allowance": 30.0,
+      "scale_marginal_equalities": false,
+      "checked_gap_tolerance": 2e-07,
+      "solver_tolerance": 2e-10,
+      "policy": "Run only after initial retries fail; add all initial and recovery elapsed times"
+    },
+    {
+      "options": {
+        "min_switch_step_length": 0.01,
+        "min_terminate_step_length": 1e-08
+      },
+      "max_iter": 1200,
+      "requested_allowance": 600.0,
+      "scale_marginal_equalities": false,
+      "checked_gap_tolerance": 2e-07,
+      "solver_tolerance": 2e-10,
+      "policy": "Run only after initial retries fail; add all initial and recovery elapsed times"
+    }
+  ]
+}

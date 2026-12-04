@@ -1,0 +1,26 @@
+{
+  "canonical_block": 0,
+  "cases": 44000,
+  "fresh_full_accepted": 44000,
+  "fresh_full_failed": 0,
+  "fresh_unresolved": 0,
+  "changed_final_decisions": 0,
+  "changed_alarm_indicators": 0,
+  "changed_cell_alarm_counts": 0,
+  "historical_cell_alarm_counts_identical": true,
+  "historical_final_decisions_identical": true,
+  "fresh_false_alarm_count": 0,
+  "historical_false_alarm_count_for_check_only": 0,
+  "fresh_detection_rate": 0.07240909090909091,
+  "historical_detection_rate_for_check_only": 0.07240909090909091,
+  "historical_file_sha256": "ea0e2484177e04621ac4fc46e0c05335708062da0007f0f88230617d4b7c2117",
+  "historical_columns_read": [
+    "population_id",
+    "trial",
+    "N",
+    "eta",
+    "full_decision"
+  ],
+  "historical_reference_values_or_runtimes_read": false,
+  "purpose": "Supplementary historical decision-parity check; no manuscript figure number is assigned"
+}

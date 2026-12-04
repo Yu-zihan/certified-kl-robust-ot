@@ -1,0 +1,40 @@
+{
+  "cases": 3660,
+  "dependencies": {
+    "POT": "0.9.6.post1",
+    "clarabel": "0.11.1",
+    "cvxpy": "1.8.1",
+    "numpy": "2.4.1",
+    "pandas": "3.0.1",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "discarded_warmup_cases": 3,
+  "loop_seconds": 3.551902582985349,
+  "method_seconds": 3.51806945016142,
+  "peak_rss_bytes": 285655040,
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.2 | packaged by Anaconda, Inc. | (main, Dec 19 2025, 11:42:52) [Clang 20.1.8 ]",
+  "raw_sha256": "2258508b70ca43cabc5b330b2bf9b0b5533e3d95d4d89122c008fa4ab4bc546d",
+  "signature": {
+    "annotation": "aggre_label",
+    "block": 0,
+    "limit": 0,
+    "method": "simple",
+    "protocol_sha256": "081e39da00d322915764f6594587ad1bf273521ca379cb71e3acd9d60b269ad9",
+    "source_hashes": {
+      "compute_human.py": "cb37b0fcf0e55d7be6ab49f3fac7ee968f975f6a2d34462e6fa094a4f450ff50",
+      "repository/experiments/cifar_batch_audit/cifar10n/compute.py": "27fe68e8ca75628b6a456a00abbf630144f9d65cf3ab5e349eb2fc241a35137b",
+      "repository/experiments/cifar_batch_audit/cifar10n/config.py": "177fd5d5fa49ef94dedd0087d2ec4ad871e442a373dff1ed172e914b6201da37",
+      "repository/src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+      "repository/src/atoms.py": "32d15a4fad2bafae9b061cc4c77ae1cfd6258d097365547f554974b3efb0394e",
+      "repository/src/calibration.py": "e11128988759478ec068f94aba8f18f3ec14ff1668822a0a9c003157f74a2cd1",
+      "repository/src/entropic.py": "736835a6a2759805e95ed13851d3658524e84597c0148b40767ea7c73892509f",
+      "repository/src/lv.py": "4ea0d58b5c14ee67a7f9b7ee96482a249801382e90a8f291fbad70f36b8a1a6d",
+      "repository/src/penalized.py": "b3e5c5ddfbe06fdaab69f68ec561ed214593a44dd37d934c26ba1ad47b61682f",
+      "repository/src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+      "repository/src/screening.py": "f2adb51eb2c8021b9decc1f07b69a997b47111c51f8899e7de5db5078729a958",
+      "repository/src/transport.py": "e768dfdbabd24ef59c8b6d562f45f052d6301db48318db88e1723cd1d4bce6a9"
+    }
+  }
+}

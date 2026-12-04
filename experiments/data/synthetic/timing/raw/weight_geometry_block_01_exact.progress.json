@@ -1,0 +1,11 @@
+{
+  "suite": "weight_geometry",
+  "method": "exact",
+  "block": 1,
+  "completed": 9000,
+  "expected": 9000,
+  "accepted": 8989,
+  "unresolved": 11,
+  "measured_seconds": 244.82081830495295,
+  "wall_seconds": 245.97492729104124
+}

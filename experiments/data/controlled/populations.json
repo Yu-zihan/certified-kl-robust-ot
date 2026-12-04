@@ -1,0 +1,332 @@
+[
+  {
+    "population_id": 0,
+    "path": "baseline",
+    "strength": 0.0,
+    "pstar": [
+      0.35,
+      0.25,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.0
+  },
+  {
+    "population_id": 1,
+    "path": "cat_to_dog",
+    "strength": 0.05,
+    "pstar": [
+      0.33349999999999996,
+      0.2665,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0003060369899744903,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.053515978240805236
+  },
+  {
+    "population_id": 2,
+    "path": "cat_to_dog",
+    "strength": 0.1,
+    "pstar": [
+      0.317,
+      0.283,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0006120739799489796,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.1070319564816103
+  },
+  {
+    "population_id": 3,
+    "path": "cat_to_dog",
+    "strength": 0.2,
+    "pstar": [
+      0.284,
+      0.316,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0012241479598979602,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.21406391296322078
+  },
+  {
+    "population_id": 4,
+    "path": "cat_to_dog",
+    "strength": 0.4,
+    "pstar": [
+      0.218,
+      0.382,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0024482959197959196,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.42812782592644144
+  },
+  {
+    "population_id": 5,
+    "path": "cat_to_dog",
+    "strength": 0.6,
+    "pstar": [
+      0.152,
+      0.44799999999999995,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0036724438796938794,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.6421917388896621
+  },
+  {
+    "population_id": 6,
+    "path": "cat_to_dog",
+    "strength": 0.8,
+    "pstar": [
+      0.08600000000000002,
+      0.514,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.004896591839591839,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.8562556518528829
+  },
+  {
+    "population_id": 7,
+    "path": "cat_to_dog",
+    "strength": 1.0,
+    "pstar": [
+      0.020000000000000018,
+      0.58,
+      0.18,
+      0.12,
+      0.1
+    ],
+    "clean_ot": 0.0061207397994898,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 1.0703195648161037
+  },
+  {
+    "population_id": 8,
+    "path": "cat_to_automobile",
+    "strength": 0.05,
+    "pstar": [
+      0.33349999999999996,
+      0.25,
+      0.18,
+      0.12,
+      0.1165
+    ],
+    "clean_ot": 0.001663682357077346,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.29092427300498613
+  },
+  {
+    "population_id": 9,
+    "path": "cat_to_automobile",
+    "strength": 0.1,
+    "pstar": [
+      0.317,
+      0.25,
+      0.18,
+      0.12,
+      0.133
+    ],
+    "clean_ot": 0.0033273647141546987,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.5818485460099734
+  },
+  {
+    "population_id": 10,
+    "path": "cat_to_automobile",
+    "strength": 0.2,
+    "pstar": [
+      0.284,
+      0.25,
+      0.18,
+      0.12,
+      0.16599999999999998
+    ],
+    "clean_ot": 0.006654729428309424,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 1.1636970920199516
+  },
+  {
+    "population_id": 11,
+    "path": "cat_to_automobile",
+    "strength": 0.4,
+    "pstar": [
+      0.218,
+      0.25,
+      0.18,
+      0.12,
+      0.23199999999999998
+    ],
+    "clean_ot": 0.013309458856618842,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 2.327394184039902
+  },
+  {
+    "population_id": 12,
+    "path": "cat_to_automobile",
+    "strength": 0.6,
+    "pstar": [
+      0.152,
+      0.25,
+      0.18,
+      0.12,
+      0.298
+    ],
+    "clean_ot": 0.01996418828492828,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 3.491091276059856
+  },
+  {
+    "population_id": 13,
+    "path": "cat_to_automobile",
+    "strength": 0.8,
+    "pstar": [
+      0.08600000000000002,
+      0.25,
+      0.18,
+      0.12,
+      0.364
+    ],
+    "clean_ot": 0.026618917713237704,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 4.6547883680798074
+  },
+  {
+    "population_id": 14,
+    "path": "cat_to_automobile",
+    "strength": 1.0,
+    "pstar": [
+      0.020000000000000018,
+      0.25,
+      0.18,
+      0.12,
+      0.42999999999999994
+    ],
+    "clean_ot": 0.03327364714154713,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 5.81848546009976
+  },
+  {
+    "population_id": 15,
+    "path": "reversed_mixture",
+    "strength": 0.05,
+    "pstar": [
+      0.33749999999999997,
+      0.2435,
+      0.18,
+      0.1265,
+      0.1125
+    ],
+    "clean_ot": 0.0015862885689729516,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.27739060088086315
+  },
+  {
+    "population_id": 16,
+    "path": "reversed_mixture",
+    "strength": 0.1,
+    "pstar": [
+      0.325,
+      0.23700000000000002,
+      0.18,
+      0.133,
+      0.125
+    ],
+    "clean_ot": 0.0031725771379458975,
+    "clean_acceptable": true,
+    "clean_cost_ratio": 0.5547812017617253
+  },
+  {
+    "population_id": 17,
+    "path": "reversed_mixture",
+    "strength": 0.2,
+    "pstar": [
+      0.3,
+      0.224,
+      0.18,
+      0.14600000000000002,
+      0.15000000000000002
+    ],
+    "clean_ot": 0.006345154275891805,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 1.1095624035234524
+  },
+  {
+    "population_id": 18,
+    "path": "reversed_mixture",
+    "strength": 0.4,
+    "pstar": [
+      0.25,
+      0.198,
+      0.18,
+      0.172,
+      0.19999999999999998
+    ],
+    "clean_ot": 0.012690308551783611,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 2.2191248070469047
+  },
+  {
+    "population_id": 19,
+    "path": "reversed_mixture",
+    "strength": 0.6,
+    "pstar": [
+      0.19999999999999998,
+      0.172,
+      0.18,
+      0.198,
+      0.25
+    ],
+    "clean_ot": 0.01903546282767542,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 3.328687210570358
+  },
+  {
+    "population_id": 20,
+    "path": "reversed_mixture",
+    "strength": 0.8,
+    "pstar": [
+      0.15,
+      0.146,
+      0.18,
+      0.224,
+      0.3
+    ],
+    "clean_ot": 0.025380617103567225,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 4.43824961409381
+  },
+  {
+    "population_id": 21,
+    "path": "reversed_mixture",
+    "strength": 1.0,
+    "pstar": [
+      0.1,
+      0.12,
+      0.18,
+      0.25,
+      0.35
+    ],
+    "clean_ot": 0.031725771379459033,
+    "clean_acceptable": false,
+    "clean_cost_ratio": 5.547812017617264
+  }
+]

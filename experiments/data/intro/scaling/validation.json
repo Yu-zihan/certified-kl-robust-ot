@@ -1,0 +1,22 @@
+{
+  "rows": 420,
+  "instances": 60,
+  "certified_calls": 420,
+  "uncertified_calls": 0,
+  "max_certified_gap": 3.855842786726349e-08,
+  "methods_have_identical_instance_costs": true,
+  "ordinary_ot_controls_agree": true,
+  "source_hashes_unchanged": true,
+  "median_aggregation_verified": true,
+  "recovered_invocations": 5,
+  "recovery_includes_initial_retry_times": true,
+  "all_plotted_groups_complete": true,
+  "comparison_with_original_formulation": {
+    "identical_costs": true,
+    "overlapping_verified_intervals": 420
+  },
+  "toy_exponential_cone_counts": {
+    "ot": 0,
+    "rot": 10
+  }
+}

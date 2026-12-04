@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using this work."
+type: software
+title: "LV certificates for KL-constrained optimal transport"
+version: 0.5.0
+authors:
+  - name: "LV contributors"
+license: MIT
+abstract: >-
+  Numerical code accompanying the manuscript Certified Bounds for KL-Constrained
+  Robust Optimal Transport via ϵ-Contamination Sets. The method computes
+  lower and upper bounds using LV approximations and augmented balanced OT.

@@ -1,0 +1,12 @@
+# Reference experiment package pins. Use a compatible Python interpreter.
+# Saved run manifests record their own versions and source hashes.
+# LV method only (NumPy, SciPy, POT): python -m pip install -e .
+# Optional direct KL references: python -m pip install -e '.[reference]'
+numpy==2.4.1
+scipy==1.17.0
+pandas==3.0.1
+cvxpy==1.8.1
+clarabel==0.11.1
+POT==0.9.6.post1
+matplotlib==3.10.8
+threadpoolctl==3.6.0

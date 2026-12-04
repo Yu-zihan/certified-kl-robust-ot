@@ -1,0 +1,15 @@
+{
+  "python": "3.14.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "numpy": "2.4.1",
+  "scipy": "1.17.0",
+  "cvxpy": "1.8.1",
+  "POT": "0.9.6.post1",
+  "blas_threads": 1,
+  "final_experiment_source_hashes": {
+    "1.3_budget_penalty.py": "c79171e38c3255bf43d0769797cf4a98105f726bad9572f86460ce5c557d8c9e",
+    "budget_penalty_core.py": "f4078dd29ecf2af32e3b11d7d6031c21c52d977cec18f3a2e070bee2c9df31d0",
+    "plot_budget_penalty.py": "414705082eddc3ad4678dc2dc99c49f43f1b7f0604e43717ea3dc01895043bca",
+    "validate_budget_penalty.py": "ff653101fe9e0990b9fe2419586c2d64ef7fcd7a4ec90ce155577dfd02790173"
+  }
+}

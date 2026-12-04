@@ -1,0 +1,7 @@
+{
+  "derived_by": "Column selection and a one-to-one LP/Sinkhorn join of historical block 0; no optimization",
+  "source_name": "quality_block0.csv",
+  "source_sha256": "e9f897b4705e57778a35dc72bee7064f1c48eb4d4186331d8cb68b88625bf067",
+  "rows": 13000,
+  "output_sha256": "21fee04aa6bf1ee533645e10a2c4fd5a581ce44b87b6d0ea15f0520559d8f7bf"
+}

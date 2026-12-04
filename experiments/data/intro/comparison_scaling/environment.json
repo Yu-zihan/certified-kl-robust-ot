@@ -1,0 +1,13 @@
+{
+  "python": "3.14.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.4.1",
+    "scipy": "1.17.0",
+    "POT": "0.9.6.post1",
+    "cvxpy": "1.8.1",
+    "clarabel": "0.11.1",
+    "pandas": "3.0.1",
+    "threadpoolctl": "3.6.0"
+  }
+}

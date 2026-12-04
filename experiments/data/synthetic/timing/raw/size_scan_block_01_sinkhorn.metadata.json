@@ -1,0 +1,39 @@
+{
+  "suite": "size_scan",
+  "method": "sinkhorn",
+  "block": 1,
+  "expected": 4000,
+  "completed": 4000,
+  "accepted": 4000,
+  "unresolved": 0,
+  "runtime_seconds": 1396.7917453557602,
+  "construction_seconds": 0.0,
+  "wall_seconds": 1398.1701307090116,
+  "input_query_order_sha256": "2a509677c2434a321efa2630917d0f42adc5fb167842ebab5cf577c737022597",
+  "actual_lv_module": "/Users/yzh/Desktop/Code/Python/LV/synthetic_sharp_rerun_20261018/repository/src/lv.py",
+  "source_sha256": {
+    "src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+    "src/atoms.py": "32d15a4fad2bafae9b061cc4c77ae1cfd6258d097365547f554974b3efb0394e",
+    "src/calibration.py": "e11128988759478ec068f94aba8f18f3ec14ff1668822a0a9c003157f74a2cd1",
+    "src/entropic.py": "736835a6a2759805e95ed13851d3658524e84597c0148b40767ea7c73892509f",
+    "src/lv.py": "4ea0d58b5c14ee67a7f9b7ee96482a249801382e90a8f291fbad70f36b8a1a6d",
+    "src/penalized.py": "b3e5c5ddfbe06fdaab69f68ec561ed214593a44dd37d934c26ba1ad47b61682f",
+    "src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+    "src/screening.py": "f2adb51eb2c8021b9decc1f07b69a997b47111c51f8899e7de5db5078729a958",
+    "src/transport.py": "e768dfdbabd24ef59c8b6d562f45f052d6301db48318db88e1723cd1d4bce6a9"
+  },
+  "driver_sha256": "a3915cb815a99c3694637bbf6ea342f468d91f61b3b45086d1a5d77060295744",
+  "inner_cache": {
+    "hits": 5900,
+    "misses": 100,
+    "maxsize": 4096,
+    "currsize": 100
+  },
+  "outer_cache": {
+    "hits": 112400,
+    "misses": 100,
+    "maxsize": 4096,
+    "currsize": 100
+  },
+  "raw_sha256": "ce505de55e0dc40e2dac90801b4ce0e325c794bbca45f88d873a019e6201eee8"
+}

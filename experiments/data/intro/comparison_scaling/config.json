@@ -1,0 +1,107 @@
+{
+  "points": 160,
+  "counts": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "families": [
+    "shifted_gaussian",
+    "gaussian_mixture"
+  ],
+  "methods": [
+    "ot_network_simplex",
+    "ot_clarabel",
+    "rot_clarabel"
+  ],
+  "rho": 0.01,
+  "cost_divisor": 64.0,
+  "sample_count": 1280,
+  "comparison": "One fixed reference per family/seed versus independent targets",
+  "target_seed_rule": "uint64 SeedSequence([20261029, family_id, seed, query_1based])",
+  "prefix_rule": "Solve through max(counts) once; sum actual first N call runtimes",
+  "method_order": "Left rotation by (seed + zero_based_query) modulo 3",
+  "timing": "Sum original timed_solve runtime: model construction, compilation, solve/retries, certification",
+  "excluded": "Input generation, I/O, gc.collect and Python call-wrapper overhead",
+  "diagnostic": "call_wall_runtime additionally includes GC and wrapper/fallback overhead",
+  "threads": 1,
+  "warm_start": false,
+  "transport_entropy": 0.0,
+  "solver_tolerance": 2e-10,
+  "checked_gap_tolerance": 2e-07,
+  "retry_stages": [
+    [
+      "initial",
+      30.0,
+      700,
+      true,
+      null
+    ],
+    [
+      "unscaled_retry",
+      30.0,
+      700,
+      false,
+      [
+        {},
+        {
+          "max_step_fraction": 0.9
+        },
+        {
+          "equilibrate_enable": false
+        }
+      ]
+    ],
+    [
+      "extended_retry",
+      600.0,
+      1200,
+      false,
+      [
+        {
+          "min_switch_step_length": 0.01,
+          "min_terminate_step_length": 1e-08
+        }
+      ]
+    ]
+  ],
+  "source_sha256": {
+    "src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+    "src/balanced_ot.py": "1a312c38b37ea1c24f39ca0448fdb1fc726b08f77da831e45247bae6c0f3d62b",
+    "src/compatibility_pipeline.py": "d80373230cd4e9b2aa49fd0bf6bbf3b5ec0c20f40c7ad01a9d2f043ad5f4a321",
+    "src/kl_constrained_ot.py": "4656fbbd8a1c633afdebd8cdef71aa68207353de29acef15008c654f9386c47b",
+    "src/kl_radius_calibration.py": "9b0f13819c2619ef18c4e6a4cf27259f26abc1caf4ef01860498be1ca035f50a",
+    "src/lv_certificates.py": "a01ad230e49769d357e1d47ea0d5ddbb88f77a525f1c48d8409d9de37ba2958d",
+    "src/numerical_bounds.py": "a52828f54251013f3c9416e1a036f6d8f37be6e610879af35c82f1183ba43c59",
+    "src/penalty_calibration.py": "bc8916eb75678e5c7ed6c0a1c4865acef43e58d59b2e7e17cb3404edbc3d1541",
+    "src/screening_bounds.py": "4c0dc047fa824b77caa58199cf2802be4fdbbe3167a51affde0f422e6787ccc5",
+    "src/sinkhorn_ot.py": "ce555bb9de8e55e51be624d4f336c598327a3e3171460767f6638c87ef8e8c3d",
+    "experiments/__init__.py": "f35bf39470ff2ddb4f172cbb0e3877f913ef87035c3d9e814e2886b70acfb42d",
+    "experiments/cifar10_controlled/plot.py": "81c3db93ecea5c28e5b2410b71f0e6ad535d2681906c0d917f083dfca811cb83",
+    "experiments/cifar10_controlled/run.py": "e19813a9df15020f6a19e31c0e6530a2554c9c1a6a351fccc913fddae732e4a4",
+    "experiments/cifar10n_human/plot.py": "012a3b52fb34f497a57046797ccaa491a40a5276b7a7c9f0bf4781af7f72c114",
+    "experiments/cifar10n_human/run.py": "395066bde9b1a480302baa433e9d96d106bbae6007e97a1ca21a7e30f462c642",
+    "experiments/cifar_common.py": "eebcded2e869da86d2b87ac6adc3e2b4df1174dc909f37f065a12d2e918bba50",
+    "experiments/common.py": "c591724e4fb535c0e1d402fe23351c59c665f130bbae5b8600b981166c949227",
+    "experiments/comparison_scaling/plot.py": "57b8261db88d7c755334a85f9cd31046057f42b67cd27d9923f0bc9be635f0f8",
+    "experiments/comparison_scaling/run.py": "b019b7e1a1c846bfbc14c2f12ef0ae6a5304ddb52f214246af0119d72f2289be",
+    "experiments/penalty_calibration/plot.py": "8ce031e6f276eb1c6f4419f6b8b036f24b4e8417aeb199b9ffa4b5bde4eee1ad",
+    "experiments/penalty_calibration/run.py": "e96e6e3c8d05c9ca0665079d56e0d852e161e1b2903e8d5482ef9414b16501e9",
+    "experiments/prepare_features.py": "f08e2541c3cbfa898adbc8e3d8486ced391d537ecc562426fcb30dc3c8129478",
+    "experiments/solver_scaling/plot.py": "d40d0448b68d32bf8bc6414557f580d6493f3639277db5edcf8511015fa05f7a",
+    "experiments/solver_scaling/run.py": "ce80b4bfb47bc88f9c0e2b56ecdaa38d604cd884b4654720cb3732e889c32d26",
+    "experiments/synthetic_intervals/plot.py": "3e66c3cd32fc10cb9f41183eff53eacde20d7adad8113841cf831e6b9f6ff85b",
+    "experiments/synthetic_intervals/run.py": "a42c34db4c1c867f422dddca2fc5731081fc712caef61327f86131ca74de5f49"
+  },
+  "warmup": "One independent K=20, seed=999 call per method; excluded"
+}

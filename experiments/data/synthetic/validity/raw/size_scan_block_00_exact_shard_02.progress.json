@@ -1,0 +1,11 @@
+{
+  "suite": "size_scan",
+  "method": "exact",
+  "block": 0,
+  "completed": 500,
+  "expected": 500,
+  "accepted": 500,
+  "unresolved": 0,
+  "measured_seconds": 9.418114960019016,
+  "wall_seconds": 9.673028042016085
+}

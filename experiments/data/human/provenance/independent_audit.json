@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "family": "CIFAR-10N",
+  "cases": 10980,
+  "fresh_method_queries": 219600,
+  "standalone_intervals": 21960,
+  "blocks": 5,
+  "incorrect_certificates": 0,
+  "final_disagreements": 0,
+  "invalid_intervals": 0,
+  "maximum_numerical_violation": 3.098366415684624e-10,
+  "tolerance": 2e-07,
+  "all_sources_inputs_and_historical_hashes_match": true,
+  "test_histograms_reconstructed": 10980,
+  "calibration_kl_reconstructed": 21960,
+  "validation_role_and_threshold_rechecked": true,
+  "historical_exact_decisions_preserved": true,
+  "outer_lower_endpoints_identical": true,
+  "root_or_optimization_calls_during_audit": 0,
+  "all_timing_blocks_retained": true,
+  "quality": [
+    {
+      "annotation": "aggre_label",
+      "detection_rate": 0.5983333333333334,
+      "false_alarm_rate": 0.0,
+      "empirical_coverage": 0.9549180327868853
+    },
+    {
+      "annotation": "random_label1",
+      "detection_rate": 0.4125,
+      "false_alarm_rate": 0.0,
+      "empirical_coverage": 0.9510928961748634
+    },
+    {
+      "annotation": "worse_label",
+      "detection_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "empirical_coverage": 0.9437158469945355
+    }
+  ],
+  "results": [
+    {
+      "annotation": "aggre_label",
+      "inner": "simple",
+      "additional_certificates": 366,
+      "added_alarms": 116,
+      "added_compatible": 250,
+      "remaining_exact": 936,
+      "runtime_mean": 3.6145984853850677,
+      "runtime_sd": 0.11951604631004568,
+      "screen_runtime_mean": 3.765538337943144,
+      "screen_runtime_sd": 0.1074149131787811,
+      "paired_speedups": [
+        1.0509751604681286,
+        1.0273530642685753,
+        1.0358137604174376,
+        1.0260336710179563,
+        1.0698121484695031
+      ],
+      "ratio_of_mean_runtimes": 1.041758400875885,
+      "positive_saving_blocks": 5
+    },
+    {
+      "annotation": "aggre_label",
+      "inner": "sharp",
+      "additional_certificates": 557,
+      "added_alarms": 116,
+      "added_compatible": 441,
+      "remaining_exact": 745,
+      "runtime_mean": 3.161680064094253,
+      "runtime_sd": 0.052143957591072744,
+      "screen_runtime_mean": 3.765538337943144,
+      "screen_runtime_sd": 0.1074149131787811,
+      "paired_speedups": [
+        1.1879593399859352,
+        1.2111678279162785,
+        1.1643972816725006,
+        1.1800274017602252,
+        1.210829132574701
+      ],
+      "ratio_of_mean_runtimes": 1.1909928460841537,
+      "positive_saving_blocks": 5
+    },
+    {
+      "annotation": "random_label1",
+      "inner": "simple",
+      "additional_certificates": 274,
+      "added_alarms": 205,
+      "added_compatible": 69,
+      "remaining_exact": 1130,
+      "runtime_mean": 4.084526951785665,
+      "runtime_sd": 0.14838878460806984,
+      "screen_runtime_mean": 3.8228981127380393,
+      "screen_runtime_sd": 0.0782470574623688,
+      "paired_speedups": [
+        0.9293609149091816,
+        0.9448894501766911,
+        0.9518413602460842,
+        0.9428629283080802,
+        0.9129271263945455
+      ],
+      "ratio_of_mean_runtimes": 0.9359463550771168,
+      "positive_saving_blocks": 0
+    },
+    {
+      "annotation": "random_label1",
+      "inner": "sharp",
+      "additional_certificates": 490,
+      "added_alarms": 205,
+      "added_compatible": 285,
+      "remaining_exact": 914,
+      "runtime_mean": 3.5258196244831197,
+      "runtime_sd": 0.08630530343809971,
+      "screen_runtime_mean": 3.8228981127380393,
+      "screen_runtime_sd": 0.0782470574623688,
+      "paired_speedups": [
+        1.1061626490355958,
+        1.0639900697511124,
+        1.0840994068950531,
+        1.082579073418708,
+        1.0852696960216548
+      ],
+      "ratio_of_mean_runtimes": 1.084257993855392,
+      "positive_saving_blocks": 5
+    },
+    {
+      "annotation": "worse_label",
+      "inner": "simple",
+      "additional_certificates": 212,
+      "added_alarms": 0,
+      "added_compatible": 212,
+      "remaining_exact": 397,
+      "runtime_mean": 1.585673388885334,
+      "runtime_sd": 0.045240139809769486,
+      "screen_runtime_mean": 1.6749620123882778,
+      "screen_runtime_sd": 0.03162606702801061,
+      "paired_speedups": [
+        1.0480590147577482,
+        1.0478019930942684,
+        1.0805647156118805,
+        1.0419910054781574,
+        1.0645666041348976
+      ],
+      "ratio_of_mean_runtimes": 1.0563095932168667,
+      "positive_saving_blocks": 5
+    },
+    {
+      "annotation": "worse_label",
+      "inner": "sharp",
+      "additional_certificates": 350,
+      "added_alarms": 0,
+      "added_compatible": 350,
+      "remaining_exact": 259,
+      "runtime_mean": 1.2357382202520966,
+      "runtime_sd": 0.007377572762350333,
+      "screen_runtime_mean": 1.6749620123882778,
+      "screen_runtime_sd": 0.03162606702801061,
+      "paired_speedups": [
+        1.3290186108007083,
+        1.3912605757628613,
+        1.3536377308840841,
+        1.3603846989155455,
+        1.3428035327415262
+      ],
+      "ratio_of_mean_runtimes": 1.35543433466562,
+      "positive_saving_blocks": 5
+    }
+  ],
+  "script_sha256": "1ba2d79d52f27793f20f0520c568da35cf1982f431e45f5d9d4ea17c6f4e5af3"
+}

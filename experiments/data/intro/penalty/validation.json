@@ -1,0 +1,22 @@
+{
+  "instances": 160,
+  "fixed_rows": 800,
+  "calibrated_rows": 1280,
+  "penalty_solves": 13485,
+  "rejected_penalty_attempts": 0,
+  "max_penalty_gap": 1.4237753023782496e-07,
+  "max_recomputed_kl_error": 0.0,
+  "max_transport_excess": 7.314519623324856e-08,
+  "calibration_failures": 0,
+  "max_calibration_relative_error": 0.0001192740120731,
+  "inactive_source": 0,
+  "inactive_target": 0,
+  "exact_certified": 1280,
+  "max_exact_gap": 3.579912755125036e-09,
+  "calibration_runtime_total": 69.55826283124037,
+  "calibration_solve_count_total": 12201,
+  "unchanged_solver_hashes": true,
+  "same_previous_instance_costs": true,
+  "transpose_check": true,
+  "inactive_check": true
+}

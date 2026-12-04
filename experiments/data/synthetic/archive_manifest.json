@@ -1,0 +1,1440 @@
+{
+  "status": "Imported historical measurements; not recomputed by the release drivers.",
+  "files": [
+    {
+      "path": "inputs/size_scan/instances.npz",
+      "sha256": "0a16e84b8e467e333ce4ff85cc3059c6386635799598be0a2bba8add8fdf3a8a",
+      "original_archive": "size_scan",
+      "original_name": "instances.npz"
+    },
+    {
+      "path": "inputs/size_scan/raw.csv",
+      "sha256": "35eee1e51c927de1d83e00ed058b72fbfb4c2a3068c94a530725a7a7b0c1c702",
+      "original_archive": "size_scan",
+      "original_name": "raw.csv"
+    },
+    {
+      "path": "inputs/weight_geometry/instances.npz",
+      "sha256": "e93a36748249a1fe5112989c89d82da7715728ad85b0e9acefdd1f5e89958b4d",
+      "original_archive": "weight_geometry",
+      "original_name": "instances.npz"
+    },
+    {
+      "path": "inputs/weight_geometry/raw.csv",
+      "sha256": "7bf73f97e8c34881cabb963e89f74f313722cb94f678f96c60c836fb7c162a05",
+      "original_archive": "weight_geometry",
+      "original_name": "raw.csv"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_00.jsonl.gz",
+      "sha256": "0c2ff02862d129fb0007dd9c7e66626401d6a2292e1b8c8051e406d9ba7bfb14",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_00.metadata.json",
+      "sha256": "3a05a19b90e4d8a97cf5361f8ae029078f6ac08495ede91573074952659e6099",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_00.progress.json",
+      "sha256": "6a5edc2f1ad3e44f652f99c556b22abac96e72650eb254f931e39827248093be",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_01.jsonl.gz",
+      "sha256": "43b113eeb0f7ac6ba2355daf79fb991b5e2c87c125883d63faa777a8e920e22f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_01.metadata.json",
+      "sha256": "82eb817aa99152184f4427ba52087b224dc2a2bd214a755aff885ed5d282f2d8",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_01.progress.json",
+      "sha256": "c696d6467e811b513360c57c0ee04a02aa448ae1399b790e3db24e8733028637",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_02.jsonl.gz",
+      "sha256": "820f9b2a275c4210eb8664eb4419d2bd5583a0358fec4b5cd8e9789f80153157",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_02.metadata.json",
+      "sha256": "8c3c8684b3951ba1e9ea08d64fca4e6a1c051639088be0eac94f2bf5e358b72b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_02.progress.json",
+      "sha256": "e25ed909cebd081f0b287f2f41f1104a369bac9e841385923b7d5261621f136c",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_03.jsonl.gz",
+      "sha256": "e63f66a2dabe25fd28ea6deb8a4e8cae1f3071e4ef442958f27abf99e1c84b0f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_03.metadata.json",
+      "sha256": "8d08967948b9cce7b3df149b1d12f395c93846331a5630773fabc11d7459fc2a",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_03.progress.json",
+      "sha256": "8aa8102cdcf9d5609e4c74e4658284f3454bf74f998ef045febd86b9ca937a31",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_04.jsonl.gz",
+      "sha256": "d632753a4dca02bdced264575143f0328a433f4a684b7196a65100f6b7e1cf7e",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_04.metadata.json",
+      "sha256": "366af6dddc2b6b8a9f8eac73280a97fcec29d6dbcf9dd0d7e4af1ae30b74d192",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_04.progress.json",
+      "sha256": "9280e255e6cf1d2fece67ff7bbbdc8cc40ff7c3dc1a3eb6b7f28bd5a6d27e604",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_05.jsonl.gz",
+      "sha256": "719c77d78417593bed2357c0cc05e8a8169e9a447045f0a2d6b51cb2cd9c8c3d",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_05.metadata.json",
+      "sha256": "ae4cd49a7bfeb1569d7483cd85642e9499c79189d71e23dd7f85d047eac088d9",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_05.progress.json",
+      "sha256": "784a1bd93c757fca01c3d93b4483177545c9052a3abfb712cc8fe2c7e70312ce",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_06.jsonl.gz",
+      "sha256": "9ac3fd0b6534ee016dc8362be83c5919b919ac9b678e84c86f3e4e9f62f38c30",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_06.metadata.json",
+      "sha256": "634e7c4a1dc49407951c46802fb85b2e995eef4210f8344281396987a3ca7d9e",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_06.progress.json",
+      "sha256": "76ebe07752f37bfe4f3e3d67055e7e7aaada22ca039332985b1efae8a0378b53",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_07.jsonl.gz",
+      "sha256": "6b53766fa3d6a29aee5f39ed6fdc2dabc7a8d32657a9fa9a4b01394bab80983e",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_07.metadata.json",
+      "sha256": "75f095498e53560fcd413f334a98ebc95fcef53a239520154c3f5a36ea8f0eff",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_exact_shard_07.progress.json",
+      "sha256": "4c677d9d36093852f2b302051cba06bf676a4113db146440e04b9f920498e4b0",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact_shard_07.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_00.jsonl.gz",
+      "sha256": "56819fb4222a8a16a58b2b874b2d7419166ac40834d145500015066cbd680f63",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_00.metadata.json",
+      "sha256": "829ba84cd1878ecd5fbe2bfea487b83016e6d0f7841806e3b17ed8377148a92f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_00.progress.json",
+      "sha256": "cf07188b8ca0501186685d51576e4957d4e03a1faae9139c3316c107b3ef7f8e",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_01.jsonl.gz",
+      "sha256": "a20b8cc1ec2efb412064eca902d0aa7aa65928d3eb48778a6a04f21f8c0c4804",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_01.metadata.json",
+      "sha256": "23e2e51c24577044313b602de3065812698e8675739583db5ba45a6436f74e76",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_01.progress.json",
+      "sha256": "d7e3294e07c76b8e1a17de18956249fa26ce9f4de8c33449559c76a046cf05ba",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_02.jsonl.gz",
+      "sha256": "28618d11571448a170b38e146d9f65c364737a075864b97bd47c10d169885ba3",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_02.metadata.json",
+      "sha256": "2faf58aca4921fd1d08e36ea57b8b9df53b7066fe288a02ead91b52fce6b1231",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_02.progress.json",
+      "sha256": "6d8bb58b1bd08d371c218619e88b0a3f4ac23c67e6826b598646fe3db7825f6a",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_03.jsonl.gz",
+      "sha256": "5ed4369bfb7fde14a6bd96bea5d23210ccd2fc82c4f8b7b44a160e5136f22086",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_03.metadata.json",
+      "sha256": "6e3f994fab213580c1caa219e275ffc6a7ab7c4caadfcf7ed4f87cffcae8d4c1",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_03.progress.json",
+      "sha256": "8e129bd591e477c4125267f0853c40823c661b685d36d1ecad12d84e713a767a",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_04.jsonl.gz",
+      "sha256": "6c402298360e4ba0b513ec095d91f6a7a885e7b17124ac969e42e077ea410d1f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_04.metadata.json",
+      "sha256": "4162af8ac3ef7d6821903ece62b3dd9355f435713eeae300b65bdeb55ab704b9",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_04.progress.json",
+      "sha256": "eba133243dc617af4f940f05eae0bc62068c32b64efe9cf3d46b4baf5ccdadc6",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_05.jsonl.gz",
+      "sha256": "20c12273d6263dd99f5e81e5329cb56eabd31f0e36ccb8c676e3bc6b8412ab83",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_05.metadata.json",
+      "sha256": "b0911f9e16272c7573142c441f35d41f10bbf6b2080288789d00963543656d83",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_05.progress.json",
+      "sha256": "5c580779a2e16ccb3676312abef8a344123d52bd26b5601f52fb97f65c8704f5",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_06.jsonl.gz",
+      "sha256": "c8c05d436cdbd45dc8661eceda0489b7e81822b564710b7617ec116cad01452b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_06.metadata.json",
+      "sha256": "5cba152e59021e0e4430b50687fb3be19f6d739c0be83aa446f42411edb63cec",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_06.progress.json",
+      "sha256": "3b715d8452e77f6430cf2a027d77c50c555e03a285c69cec5da846e71cfc82b1",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_07.jsonl.gz",
+      "sha256": "1b2f51264b7e3a44de7945b6c4bea762a3e7dc47dde380f86ea805ef7d2a25d4",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_07.metadata.json",
+      "sha256": "6282f0cbef9071babbea198211fd05c933a7f57c200c63fbae01a3a8ab44a711",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_lp_shard_07.progress.json",
+      "sha256": "217a2536deb2db415da5fddb4b5f0cef04b6414d67302296a271844647a37c35",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp_shard_07.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_00.jsonl.gz",
+      "sha256": "e1c79fd3cee3ac1c460206f6d81efc2bc4c1b57c9ecb0495e4850860e97a07b5",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_00.metadata.json",
+      "sha256": "3d6b6e09dba03634f137bbacbf0f288fc7e2f590be5900a4eaea665c03a45529",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_00.progress.json",
+      "sha256": "b44c1545742a5fc68feb0a388e6526cf362b95ffc6622633bb2eea334792cb57",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_01.jsonl.gz",
+      "sha256": "6638eed495cb4d3802bb94704e4f588fa36746451e5bbdfcf810d849808ae5a7",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_01.metadata.json",
+      "sha256": "236c7fde1945ebc3ce21e115e9cf941869d3d03e424bc6e4d2882bcb3779b023",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_01.progress.json",
+      "sha256": "b38f6c9996f3a21cd3f25d5b196533e94f7ca464ce43b78550cfcee35ef3a460",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_02.jsonl.gz",
+      "sha256": "7a4d9e81d717847a11be80108fe14349d20441795011d397cd8e3e707bc631c7",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_02.metadata.json",
+      "sha256": "1871ad0a4f50cab34026b2334d306135260c2fd9526d022b1a00b363f04c75b2",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_02.progress.json",
+      "sha256": "e9bc67334e5608ab4608c3c37ee75eef4e83c2041c92fa0377f4de05bcab284b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_03.jsonl.gz",
+      "sha256": "5464f1925628f9d569d6a11177f57895b94beb06ac02c75faf5c9ca3f1ef3ba2",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_03.metadata.json",
+      "sha256": "e3dfe10ed618c8d65ab09434e2bb48c69008519f1e8869241297763a4ce67f2b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_03.progress.json",
+      "sha256": "aaf0aabc6e64d37be6a7ca6c76ff9636dcdbcfb70f7d3e8fcaea3a544f06ff09",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_04.jsonl.gz",
+      "sha256": "e6d084c91468abb19feef8fddae36cbfd9d90b0975b7d481ae7da6aaf130df91",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_04.metadata.json",
+      "sha256": "600ffdfd8a2fc425494edec726d9502421d1c16e83aa9ccd3cccbe4cae113b56",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_04.progress.json",
+      "sha256": "147479a0788fcc3897669cbe144a9d57f92f677d8d2555ee1d46b1dad04ab7ee",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_05.jsonl.gz",
+      "sha256": "c88532cfc5d481bbbbb8640130e83655d549065edc8c69e3042ecad1c8529b16",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_05.metadata.json",
+      "sha256": "fe55c2e7c2853ca54b17984e349a595f839fb83188d8294ec2c6c51e148c0189",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_05.progress.json",
+      "sha256": "ad5c0f0ea2652600bc3f8acf762678007c45161c836981e95871795ff297a5f6",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_06.jsonl.gz",
+      "sha256": "539c4a639794bff236915360188c119be5f6fff5da6a940de447743ba3db3f9e",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_06.metadata.json",
+      "sha256": "c54a3a78ca71eb5b1ac4a8c4558560cff164b7328226259e44c7c399ddd80100",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_06.progress.json",
+      "sha256": "5cac4a8d6e97419bf5a1ba266ca34bb3162997d8b6c26b7a7601c98b92773d6f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_07.jsonl.gz",
+      "sha256": "e1087d7351b3a133651ed53ce3b6ea9f724dacacf78eadccde89adf6a48276a8",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_07.metadata.json",
+      "sha256": "2f81181eb95515831b3cb6df11095a57b0dff01207195e1c4510836f7ae8d367",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/size_scan_block_00_sinkhorn_shard_07.progress.json",
+      "sha256": "cb10f04256f2d9520cdd220e7399c0501cdcc2afab5b39fed6ab1e765b4eac14",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn_shard_07.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_00.jsonl.gz",
+      "sha256": "4f9e7289386cc52125a225cef7e2ae476556ea9e8e0cab73ee259b2639e41bba",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_00.metadata.json",
+      "sha256": "1af8efb2a832f11894add3f0eaaa581c726eb763452e76dcfc595f9df0f8bff5",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_00.progress.json",
+      "sha256": "4586216502bdd0fdb1ebec0fba303a543547733055c015b0a553f328bdbb934c",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_01.jsonl.gz",
+      "sha256": "bad5ca77a5a7f1bd537bd6ea175fc51aee5490c578864d51022dd539e937047f",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_01.metadata.json",
+      "sha256": "d1aff352ca111d3b2571b2599cfa0f4b2ca8eb38b685a2d1ae9e4a28d3e39355",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_01.progress.json",
+      "sha256": "f60f7e7c10301012f5ac872bae0208bf38cc8f8d62f18ab9f4e04810cb7b91ec",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_02.jsonl.gz",
+      "sha256": "3701f2952d418204dc875700469ccc8fe5efe3ca2f72359c9ff9ad2be888a097",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_02.metadata.json",
+      "sha256": "e6c5a4765f36404e79f6713a7d3f66fae073d39f7808e078fb1727656ba23de7",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_02.progress.json",
+      "sha256": "91d4c6b067e455340a514fe531bd0b49d3cf64be39937f35db4508a5282ddce4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_03.jsonl.gz",
+      "sha256": "c00febab38cb457254fcd3ce87eace69cd2e56e324c451b9a97ae3433e964127",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_03.metadata.json",
+      "sha256": "e07797082797fc7804bfb07023ce2594d1d835acedbc9bcf2ed0d80f09db8ec1",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_03.progress.json",
+      "sha256": "79e64737e1bfdced2b7c395dc41e1335be6103928dc4692aeab656580b31534b",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_04.jsonl.gz",
+      "sha256": "1bef533d9f37e91fd9e7066faa5292fa2e41126327d3766350bf64a0356735b0",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_04.metadata.json",
+      "sha256": "37e8b9468718ebf185d637f0e728c267a93cbf5a1900965b28d8ce0c675588ae",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_04.progress.json",
+      "sha256": "5951d7e23be4584857097fd119f039b7943ab778faf496f3535a9b373741c4b5",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_05.jsonl.gz",
+      "sha256": "699897305be85d5911b71cc1435101a67ddfa1d1c4641e21ecdc2c64599e038f",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_05.metadata.json",
+      "sha256": "38b2f2b56f09169c1a4b83138bdd6874bd65e1addb1ad05c0ee22fb16de2b494",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_05.progress.json",
+      "sha256": "97497ca4eb04a84ac414496afc453621065ac98c93f8289fa4d6960f04b346e3",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_06.jsonl.gz",
+      "sha256": "0aece8ce074e64e41429bda9d3f1c4d229297cda7ef69aa4dfa86d7346180d28",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_06.metadata.json",
+      "sha256": "98f6a6f2aa943593ac07cdaf099f2f7f285f3027bac2276a3f6e70ba57f5ff29",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_06.progress.json",
+      "sha256": "b92a4a114656571ad81af670ac981fb61a62faf7486fc07a58595939257cb9b4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_07.jsonl.gz",
+      "sha256": "94a8ce2d6a8857084d168eb000f2a2138fbe34caf08ad050862095a78117e205",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_07.metadata.json",
+      "sha256": "188032b43ad3399b72acebb5ecf90e58a15e6ff1db277889825a3773721df2aa",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_exact_shard_07.progress.json",
+      "sha256": "0fd3174b26a7aced8c692964f0e4251058ab5568ea917ff71e525af03c85f936",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact_shard_07.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_00.jsonl.gz",
+      "sha256": "d43ec0fe65720599acac90fce4d7d4a9a55488f7e7fd8bcceebfc3ebdc432eb4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_00.metadata.json",
+      "sha256": "7e9084e0cfb5d0e10a42f284c0a284c6450a661600bf3bdd94878fc14705a3c3",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_00.progress.json",
+      "sha256": "4429a813db9446c8831985fdec1a83e3f721f8834fbc85353e4b1d44ef051796",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_01.jsonl.gz",
+      "sha256": "279e6b237906c2721ab37c33ba59a47bb69e37315ed8d151c6367f86a3d9b092",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_01.metadata.json",
+      "sha256": "4c3e45aabec62cd0ca1d39d97e0c4aa70c021e3f471d48b3b76218d98307ac27",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_01.progress.json",
+      "sha256": "3cb3a4db3a70b30f1a832a1e350ed26465ccd5e206f796e5b5b22d7fc1c5308c",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_02.jsonl.gz",
+      "sha256": "fa4badf5e638c0eb1f0d325bbacd59c6f82104ee073e4499cfd1a07c479e9ec4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_02.metadata.json",
+      "sha256": "45e938efdfbc6ef7d0766225ebb97a6db13b09fc1b278727ecc7d5b588f06912",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_02.progress.json",
+      "sha256": "286a6ea3d26a7b80100bae310beb6a1573fa76f9816417503b6cb7bcd3a3e8f2",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_03.jsonl.gz",
+      "sha256": "38d152bc919cb2ddd8f266dc9b9b175eabef147992e8cb8fe10f495c45beb0ba",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_03.metadata.json",
+      "sha256": "2285dcf8d19683585eec2958512fd2c836c3b62d9ee9f5f1786a2bc365101755",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_03.progress.json",
+      "sha256": "0cf71b031cdd4177ffce61de200e4ebc9d7af8a1ccd56ce02f59d0f06c1a08d8",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_04.jsonl.gz",
+      "sha256": "b5246957df0a27ad425f2f94f7df3b2fba30eb03d657df4d4adae13a652aca1a",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_04.metadata.json",
+      "sha256": "176e0b211340391fe640d9747d7585892eab42454a7861dfde3f0b03373370d5",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_04.progress.json",
+      "sha256": "6f2b46dd8014585f8d09aba194aff41c1990af1ad66403522f41f8c2e0a89e2d",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_05.jsonl.gz",
+      "sha256": "5967bbc6cedc94b302fdaa88548471c9733bc6aed0c01dc0041c8daded0cafac",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_05.metadata.json",
+      "sha256": "901be14855549d7e35510e9d69082af8353a1ad004520272366a61c55be2b307",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_05.progress.json",
+      "sha256": "3456ab6aa702aff9a040902a6ab8df5be8ad69bd0d6820a42ed283ea50c4152a",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_06.jsonl.gz",
+      "sha256": "70afe8938a8d21afe2f8c2682034904dc59ceb704ce4dfacb6d162d54ec5137b",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_06.metadata.json",
+      "sha256": "e3d2ed4c0d35ec1890a15bb07db9b0b44809bcb9cffc328deb1722946467760b",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_06.progress.json",
+      "sha256": "0ce4c14110d5f2127e0e6509c41463228f7c1d11d22ea83bd7b41cca79d25db9",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_07.jsonl.gz",
+      "sha256": "6da6d78cb4f69d80bddcbedd6f4147e8ad32d8f9a73d7f672f42a3d9ed8dc95a",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_07.metadata.json",
+      "sha256": "d8e86336fe152ac19b754e7b58b27e614b1ef937cc4400d052e34f316d113548",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_lp_shard_07.progress.json",
+      "sha256": "c9f07cec05c5444ceafa1e8f196b34adacd918a182adec79f28b7c398aa64735",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp_shard_07.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_00.jsonl.gz",
+      "sha256": "d9f3953ffde5dc1136300ec461012b57957eb9d1b09ad16f925eed3e2662cdc4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_00.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_00.metadata.json",
+      "sha256": "07ebc8e7325a3a2e8685165718660158992a3205bd4ac384dcb51bad1ede8db8",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_00.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_00.progress.json",
+      "sha256": "4d4c5bab71ae3a97ad743948b3bae4d525addf0d8147311a0f0d9338a4e67cda",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_00.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_01.jsonl.gz",
+      "sha256": "997e49eb5a7d97041ba94ef1ea68ec795b2b1aefecd0ad873615e3efec3865c8",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_01.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_01.metadata.json",
+      "sha256": "ba0dbc706fc3e16db91fc3dc65ee04cd0850c758062cd6ee6f9ae8f6f3bb63a0",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_01.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_01.progress.json",
+      "sha256": "7410d42ae29ab91b94d85ed30b64524f3fb60f0e2d33bf18446d3d788cc9cd14",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_01.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_02.jsonl.gz",
+      "sha256": "85eba8411a524679a96854217b00456177fc5cb261f8c1944232c5b0004aec00",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_02.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_02.metadata.json",
+      "sha256": "5a301c212d6d276f911eec0805f410a7331fd6da5e22f257a9ce4f4b679c23ef",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_02.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_02.progress.json",
+      "sha256": "fd9508b3f2acc7e663111318dc62d434933fb3532a6f838a50893f06a73adb8a",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_02.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_03.jsonl.gz",
+      "sha256": "440ed2c067b508c482550aa3221ffb8541c8b7f116fc3a7ae8e3d283bd2cb629",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_03.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_03.metadata.json",
+      "sha256": "8603d458c0f5a1d5877b36ac864d0c3b08ccd61ab5e2769bd8c04c3b7c645b82",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_03.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_03.progress.json",
+      "sha256": "cf3a983500cc70d9396ade0e8f60be7d4cdf66350298e3421fee81baa8a12d98",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_03.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_04.jsonl.gz",
+      "sha256": "a330fda023e60eb51564f3beb41c099858c9d9f864b5ed849d10392b8e38f1ce",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_04.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_04.metadata.json",
+      "sha256": "f4b643f4f503b9b2826315f7f95fe236bf28204004bc2a03b0fe90f8bca43112",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_04.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_04.progress.json",
+      "sha256": "347e823e58b5746a690d73e05586b0d8be1be7b05dba4969d53a16a2a180db09",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_04.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_05.jsonl.gz",
+      "sha256": "ad788cc4f1aa781c6483b0e56d815f1be676f585515f0bc15cd91a8bf894309e",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_05.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_05.metadata.json",
+      "sha256": "b52d909f9e9594730953d4cd55fa5ed1f9a32a1ba875b400f814e727e92f7905",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_05.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_05.progress.json",
+      "sha256": "4c0ff34acca3563d2f45c1ea17eff0bdb54838affc5a9026a72ea067d7321b78",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_05.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_06.jsonl.gz",
+      "sha256": "da6119e307d6b7c4cc09512441b03aaecefa3869b7e225e13924ac2f80faf856",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_06.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_06.metadata.json",
+      "sha256": "f8390ef1623b7be69c0f65d412bbda96c95fefd7c11c4f36be961809f200625c",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_06.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_06.progress.json",
+      "sha256": "236a774b16070b1e3bf2996c796a524aa9a95f4781c308b1a7b0e48903c4eb5c",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_06.progress.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_07.jsonl.gz",
+      "sha256": "1310f812136c060a75a7ee168dd41ec6c42254e983ec34f58a68088a20c31bf8",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_07.jsonl.gz"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_07.metadata.json",
+      "sha256": "411cd03654c938da07c203ff315357da5d482502026d1c7f221a7d37a81d0826",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_07.metadata.json"
+    },
+    {
+      "path": "validity/raw/weight_geometry_block_00_sinkhorn_shard_07.progress.json",
+      "sha256": "168c9a2efda009a00ab77b58c5c6718fd78442ca62d1707ce55900bb54e96a33",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn_shard_07.progress.json"
+    },
+    {
+      "path": "validity/analysis/RESULTS.md",
+      "sha256": "a5a46d0c900a49cb9ebbb85415985ab53c1057a645a5b66b66982b499f55bc77",
+      "original_archive": "analysis",
+      "original_name": "RESULTS.md"
+    },
+    {
+      "path": "validity/analysis/conditions.csv",
+      "sha256": "60346ffc7aafb6691a172fc46f9ce1119765002d07ca4ab7e2525fc594b3f0db",
+      "original_archive": "analysis",
+      "original_name": "conditions.csv"
+    },
+    {
+      "path": "validity/analysis/failures.csv",
+      "sha256": "54237ede642d460f2a59650fbefe2836480adca6b3ccadd74f97a696f0a75124",
+      "original_archive": "analysis",
+      "original_name": "failures.csv"
+    },
+    {
+      "path": "validity/analysis/summary.csv",
+      "sha256": "146ae6cd1a0ecac292c59abd4f47a575f84fe8ced63c78bed406c1479e8b4149",
+      "original_archive": "analysis",
+      "original_name": "summary.csv"
+    },
+    {
+      "path": "validity/analysis/summary.json",
+      "sha256": "9b2181c39e5935784d3fcd8a60688bde49e370fa2b74dc9c55464264befecee9",
+      "original_archive": "analysis",
+      "original_name": "summary.json"
+    },
+    {
+      "path": "provenance/protocol.json",
+      "sha256": "7cc0db89a8ad21d56a8dd9f1841fabe50353f943b2c50b4a8044b02adce53eab",
+      "original_archive": "validity_experiment_20261021",
+      "original_name": "protocol.json"
+    },
+    {
+      "path": "provenance/compute_completion.json",
+      "sha256": "3533553853769a77ef9fc7d71bdd206913cfd97993cf06e52e0cb3e841f91226",
+      "original_archive": "validity_experiment_20261021",
+      "original_name": "compute_completion.json"
+    },
+    {
+      "path": "provenance/delivery_manifest.json",
+      "sha256": "5a8bc61b7b3dfadb8d4a41bca3efc591a99dce7eae7838f8a0f7acfebf7b15cb",
+      "original_archive": "validity_experiment_20261021",
+      "original_name": "delivery_manifest.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_exact.jsonl.gz",
+      "sha256": "6d7011333edf78dadf44baa4849aeff432e3aa35e4a844f2d76b737502d5ffe3",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_exact.metadata.json",
+      "sha256": "f33833de1b5edb7e8f38b2bc58a54150465eadaaa26fe82443207dda436ef806",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_exact.progress.json",
+      "sha256": "330e61f4d69d3d62ddc70982afbe6ee1416dc7522221c963305c13122bb371cb",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_lp.jsonl.gz",
+      "sha256": "2057ebfd72d8daac24adbc757ec2e7c41c025587fecee9982d3e32adfe14b4f1",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_lp.metadata.json",
+      "sha256": "fbe74ed410b5ead011f4b9d678af96ec6494f0ebc7f2cb915814236c630d2d99",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_lp.progress.json",
+      "sha256": "64a279c06ab7f4bfd1292391f91c27f59a8c1f58f5cbafbf1117a10a8677d0e5",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_sinkhorn.jsonl.gz",
+      "sha256": "750366d447b89be8a3fc355bc9db8cb835d13c666b31c90b727458ab0478748c",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_sinkhorn.metadata.json",
+      "sha256": "e9bf43c1dcad05c2fd01d39eaf06e50ec88bb5174194269de9acb03d99916a61",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_00_sinkhorn.progress.json",
+      "sha256": "4b9569780b4617077f6852d202cde3d3f23559b4b7fc3aee559c768c8c57dfe6",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_00_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_exact.jsonl.gz",
+      "sha256": "9c7c1764530fbcada97aa4a41431163eb995c44e36c684086c0bf390e1dfb8be",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_exact.metadata.json",
+      "sha256": "725334f95fcd2e9994708684db64f0fd4e4f6d3a6d4c0965c506821dc90d9f49",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_exact.progress.json",
+      "sha256": "0664a8ad7629edbb6aba27b1254284f131255869beb5f5da3bedbdf36302611f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_lp.jsonl.gz",
+      "sha256": "8e895f026901b20d416aa55092848d0035f1cb358be7fec4ae7cc386fb876ec2",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_lp.metadata.json",
+      "sha256": "aa956716122cc5c9a683a2a496f05bfa29d1b9ba6a22d7d4d95a10e736ca115a",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_lp.progress.json",
+      "sha256": "9ee0facf1c98f97bb28f80c76120e1eea3e6a9ac5d24be6c5ed356249b268cf6",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_sinkhorn.jsonl.gz",
+      "sha256": "ce505de55e0dc40e2dac90801b4ce0e325c794bbca45f88d873a019e6201eee8",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_sinkhorn.metadata.json",
+      "sha256": "3e3291b177ed2a449fe66e9ead0ccf0c15c02ce88d81ccc767e4ba461be8234f",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_01_sinkhorn.progress.json",
+      "sha256": "c42c4c472ed22b86a4b7f6f22efbfa4ef74dd2971d1221e9b710f1976d4ff25a",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_01_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_exact.jsonl.gz",
+      "sha256": "ecb90dda3f66a98efd6c557d81b4676bd4430ab73f21c5645025c3f1168d5611",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_exact.metadata.json",
+      "sha256": "ccb96438961a3d46e15da95b6b6ae3eeb5bdb2c32acf70c7833cb3fa83b6635b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_exact.progress.json",
+      "sha256": "9842707df9cd0d06d227f4bb87447e49be8a46f14caa8cdee8989af001c038a2",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_lp.jsonl.gz",
+      "sha256": "c652cbf42d429efd1acd77e3ed201c3e63a735f899f4ecd3d307cacaebc0bf56",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_lp.metadata.json",
+      "sha256": "cea4403e3939d27530d5cc119a460a538fe823f418f8fb3d1f44eae987e5953b",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_lp.progress.json",
+      "sha256": "433bb5c0a7bf29e82e7169f696f0b006ae78c6ad6a4a186562122b72884d48a6",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_sinkhorn.jsonl.gz",
+      "sha256": "f422a1b84880668abb89cb9aa1650da1306e047cf9f07baa225a2a0e8286cecf",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_sinkhorn.metadata.json",
+      "sha256": "cbf083b9ac0b72af849ab3a371bf8d31868f2538d25023b8d8020954ca5e8827",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/size_scan_block_02_sinkhorn.progress.json",
+      "sha256": "bea1dfbefda12fcfc4da6f9c3b0a6b4437bd78e28e0607b3dd54ed69546e8af5",
+      "original_archive": "raw",
+      "original_name": "size_scan_block_02_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_exact.jsonl.gz",
+      "sha256": "f038982b0edf068ab270fb16ae44e0dc842e3113d0c5c087ccd2d82fd088e939",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_exact.metadata.json",
+      "sha256": "757875ad55d1b188f081105cafc662afa22ae9618ef7455c48d67ebf80c9e7a2",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_exact.progress.json",
+      "sha256": "bad51ee8d5556b27a50308175ae284748eabdaec0f195db95e37c9bdf323c77a",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_lp.jsonl.gz",
+      "sha256": "df86180715cf17341ba0beed643a451283d99ee607e649b82bc2174b07e46ec4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_lp.metadata.json",
+      "sha256": "ae1f96d8e35a4f00006a953e13ae744981effd11f45f73f7b7e72dbc10241725",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_lp.progress.json",
+      "sha256": "7485f05fa92f73881cbf3d03dd2e848439c133286185721d16d0459efb9a2d63",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_sinkhorn.jsonl.gz",
+      "sha256": "d18cd2b3eef0aa224abee493b414ed27f53a2fbc655ca6f6b5b19c696de04f34",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_sinkhorn.metadata.json",
+      "sha256": "fbcd914eb60b376327a14d9bd434d84da98966083ba0318557a522d6e7faa362",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_00_sinkhorn.progress.json",
+      "sha256": "b149b14075ec341783f3983c5c78b65c79c4185bbdd49622d2d6ce12321dc76e",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_00_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_exact.jsonl.gz",
+      "sha256": "26d4cfaea6b45dfc59455a15fdc78780baf13b0e84ad0956dc9050dec8152024",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_exact.metadata.json",
+      "sha256": "3afcb7f3ca6deaa47510a4b8e4386b12031f39e7db83c5fc67995a386215b9e3",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_exact.progress.json",
+      "sha256": "b921fc8d20534f393cfa3aed76225ee16fc865c7ecb0c88835a75cc66cdfa7cb",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_lp.jsonl.gz",
+      "sha256": "7bcc4531a3212751b93f02b95923022108a20c49a4a77dc19ecc4b777a515287",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_lp.metadata.json",
+      "sha256": "ad09aad68f3a14a4f7c388f35fa79cee3d6db7a8e69c663c5507370e3a11f6fe",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_lp.progress.json",
+      "sha256": "c9a9561f52554aff696d4847ea6c58de23c0260cdca4dd80c3d83ac0d83e0643",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_sinkhorn.jsonl.gz",
+      "sha256": "2ba3f0acb4f5ddfe37cb93aa0597995a9cef683722a08a3e0347b32d61a551ad",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_sinkhorn.metadata.json",
+      "sha256": "a598a257cb5b99a539b85b7427be4f4e544606d6859d400ff34fb2ad4b9a0549",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_01_sinkhorn.progress.json",
+      "sha256": "f4692513e83216e73a023492b406a884136de7630e3ca67191ce0418ac421c05",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_01_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_exact.jsonl.gz",
+      "sha256": "88de0b62c2960c3b2af2b3a236e1a6271dc3db17b1911fa5b022b87f3fbc24e2",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_exact.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_exact.metadata.json",
+      "sha256": "7588361f538f3090ad0479cadd230b254970e777b1d81cb2566bfeacabfd974e",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_exact.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_exact.progress.json",
+      "sha256": "cdb85c87c57fd97ac2ab3f7802370d8cf9434f5743776609d354a8f42af23478",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_exact.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_lp.jsonl.gz",
+      "sha256": "21fe6bc47910070d233c006001e93b50d5b998982afc60bd9cfbebc78395bacf",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_lp.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_lp.metadata.json",
+      "sha256": "58f28106b696b550cb773aea46322e4dd8e08eb6abee82094a8014a5b1c42d5b",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_lp.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_lp.progress.json",
+      "sha256": "07e4316bb9af495a19e19b6b69a06b7c69f0244ad638f8455d81254883b67fc4",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_lp.progress.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_sinkhorn.jsonl.gz",
+      "sha256": "a71c5cf96486c49cf53303a4b3f1405004a861c5f2c224e2a7deaceada0e23a7",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_sinkhorn.jsonl.gz"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_sinkhorn.metadata.json",
+      "sha256": "096226a8741f6055ac6a70e5baad5482129676ded71dcb83cb6402bd6d989e58",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_sinkhorn.metadata.json"
+    },
+    {
+      "path": "timing/raw/weight_geometry_block_02_sinkhorn.progress.json",
+      "sha256": "74ccb0f2d6e62ef01d676d6a2d1bc2ee6223f71b6a8ff681d5920c05d7edca91",
+      "original_archive": "raw",
+      "original_name": "weight_geometry_block_02_sinkhorn.progress.json"
+    },
+    {
+      "path": "timing/analysis/README.txt",
+      "sha256": "fae68604888daaac6b7be2ae3f7b39900c167006713272725ae55bb1df23fc08",
+      "original_archive": "analysis",
+      "original_name": "README.txt"
+    },
+    {
+      "path": "timing/analysis/all_comparison_exceptions.csv",
+      "sha256": "619adcb8f2a7c2b8b87f79e787c687a044c0b8a11c918654335a5ce907ef45cb",
+      "original_archive": "analysis",
+      "original_name": "all_comparison_exceptions.csv"
+    },
+    {
+      "path": "timing/analysis/all_unresolved_calls.csv",
+      "sha256": "1b15bae53b39e8bb6228219eed712537ff295a2e9017cd769970ff303e6cd857",
+      "original_archive": "analysis",
+      "original_name": "all_unresolved_calls.csv"
+    },
+    {
+      "path": "timing/analysis/analysis_summary.json",
+      "sha256": "df2ef94a4f0773cca3fa88f81568a02eb73ebe9649c02d8f27188b355a9172e7",
+      "original_archive": "analysis",
+      "original_name": "analysis_summary.json"
+    },
+    {
+      "path": "timing/analysis/backend_comparison_suite_summary_all_blocks.csv",
+      "sha256": "a451d0518f3451109fd1478b78f3eb18255a4c4ca71d128089e971f096f7d635",
+      "original_archive": "analysis",
+      "original_name": "backend_comparison_suite_summary_all_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/backend_comparison_suite_summary_block0.csv",
+      "sha256": "26931c799f6bcc1ee42e93d7dcd905b88550e79b935c513ad9c97dbb645eb7fb",
+      "original_archive": "analysis",
+      "original_name": "backend_comparison_suite_summary_block0.csv"
+    },
+    {
+      "path": "timing/analysis/backend_comparison_summary_all_blocks.csv",
+      "sha256": "e74e6c8e97e46c5ad933bccffb9975b331c5354232dc947a7ca4c8a9aacc008a",
+      "original_archive": "analysis",
+      "original_name": "backend_comparison_summary_all_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/backend_comparison_summary_block0.csv",
+      "sha256": "497b628d8ecebacd619034972ec62f189a4119e45843932bef712b14c5a5ce47",
+      "original_archive": "analysis",
+      "original_name": "backend_comparison_summary_block0.csv"
+    },
+    {
+      "path": "timing/analysis/endpoint_status_block0.csv",
+      "sha256": "9892daa57773738977cafd1ac08d32e265de3425702c18e63ff2ddcc4239ac52",
+      "original_archive": "analysis",
+      "original_name": "endpoint_status_block0.csv"
+    },
+    {
+      "path": "timing/analysis/quality_curves.csv",
+      "sha256": "0642eb108d1bb080bf1acde3337e5cc540de51bbce7ce366da0064443b19e2f0",
+      "original_archive": "analysis",
+      "original_name": "quality_curves.csv"
+    },
+    {
+      "path": "timing/analysis/quality_suite_summary.csv",
+      "sha256": "aca42ae0513e9bb972496cb24396ef51b983a1cbeb4bb7a47354821fcf491e4e",
+      "original_archive": "analysis",
+      "original_name": "quality_suite_summary.csv"
+    },
+    {
+      "path": "timing/analysis/quality_summary_all_blocks.csv",
+      "sha256": "9ad66236eb81937ad8a939e928ae12caa1e7055e774b6d242eea1edb45788cb2",
+      "original_archive": "analysis",
+      "original_name": "quality_summary_all_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/quality_summary_block0.csv",
+      "sha256": "2091f007276468ffcfd661787a428564f4b39c6e49b13fb4ecc3e39704a9221c",
+      "original_archive": "analysis",
+      "original_name": "quality_summary_block0.csv"
+    },
+    {
+      "path": "timing/analysis/reference_status.csv",
+      "sha256": "d2308231d7c7616b8aacabdf6e8aba4b8fd63c9805686f8217b67ce875d78e62",
+      "original_archive": "analysis",
+      "original_name": "reference_status.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_K_mode_blocks.csv",
+      "sha256": "4bfdf41728115069f1ef44dab5d29410878871d7e25c6dab3c4d20131af5c9ec",
+      "original_archive": "analysis",
+      "original_name": "runtime_K_mode_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_K_mode_ratios.csv",
+      "sha256": "37cc3196582bfb43e61c666da65bf028329284b6ab07e428f84034ef76b55055",
+      "original_archive": "analysis",
+      "original_name": "runtime_K_mode_ratios.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_K_mode_summary.csv",
+      "sha256": "7cb0db0682acc9552e775e5c7da45ea56ec45e4aac9bb8eb0eda5be6ca8730e9",
+      "original_archive": "analysis",
+      "original_name": "runtime_K_mode_summary.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_design_blocks.csv",
+      "sha256": "d0c22532ce622d4a245980cea16dcaab79da7d254ef1e143d092e4e3f632bbf1",
+      "original_archive": "analysis",
+      "original_name": "runtime_design_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_design_ratios.csv",
+      "sha256": "6858047b45c161d417dbc78cbcd19f66736db5c3cea4d0f79bf085ca321bd889",
+      "original_archive": "analysis",
+      "original_name": "runtime_design_ratios.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_design_summary.csv",
+      "sha256": "6eb15fbbef5fc5cb9806abca79d974880fd362f22bfd5ce519d4383780448682",
+      "original_archive": "analysis",
+      "original_name": "runtime_design_summary.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_family_alpha_mode_blocks.csv",
+      "sha256": "065dc0eabb609c964ccd08f3693ea88f93daead010b59034530f1da123832305",
+      "original_archive": "analysis",
+      "original_name": "runtime_family_alpha_mode_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_family_alpha_mode_ratios.csv",
+      "sha256": "0f453821a8efd816d0e8b8e9c17305a44b61e736575ea21ab9fcc0451c45dfa5",
+      "original_archive": "analysis",
+      "original_name": "runtime_family_alpha_mode_ratios.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_family_alpha_mode_summary.csv",
+      "sha256": "84986325aa5d3c16d8d083c6d0557d03c6c77164d36a8919f8f780db8ddef126",
+      "original_archive": "analysis",
+      "original_name": "runtime_family_alpha_mode_summary.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_suite_blocks.csv",
+      "sha256": "11a5433bf286fa5d2598d913985642595e1e1bf4b48a1b6fe7acb17e6a16c77c",
+      "original_archive": "analysis",
+      "original_name": "runtime_suite_blocks.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_suite_ratios.csv",
+      "sha256": "a9fa96547d47640f1eecaf23d12f045419be4696b0489f25a6ccbd4a2ac27f11",
+      "original_archive": "analysis",
+      "original_name": "runtime_suite_ratios.csv"
+    },
+    {
+      "path": "timing/analysis/runtime_suite_summary.csv",
+      "sha256": "55a0f9fc818b585302184fe3f69d3281e260f51f8381b5186d97cce2959d31c6",
+      "original_archive": "analysis",
+      "original_name": "runtime_suite_summary.csv"
+    },
+    {
+      "path": "provenance/timing_protocol.json",
+      "sha256": "71e0e304514b79fe199427f6f079155eb46ae765895c3e44054f7479a35cb93e",
+      "original_archive": "synthetic_sharp_rerun_20261018",
+      "original_name": "protocol.json"
+    },
+    {
+      "path": "conditions.csv.gz",
+      "sha256": "21fee04aa6bf1ee533645e10a2c4fd5a581ce44b87b6d0ea15f0520559d8f7bf",
+      "original_archive": "derived compact paper table",
+      "original_name": "quality_block0.csv"
+    },
+    {
+      "path": "provenance/condition_extraction.json",
+      "sha256": "16d5c560a414ffee1ffda6cc4032e7596bf8deba1f85efef04a3258fd07478ac",
+      "original_archive": "derived compact paper table",
+      "original_name": "quality_block0.csv"
+    }
+  ],
+  "selection": "Original raw records and paper summaries retained; redundant large derived tables and endpoint-plan arrays are omitted. Original research archives are unchanged."
+}

@@ -1,0 +1,11 @@
+{
+  "suite": "weight_geometry",
+  "method": "lp",
+  "block": 0,
+  "completed": 9000,
+  "expected": 9000,
+  "accepted": 9000,
+  "unresolved": 0,
+  "measured_seconds": 13.672784357971977,
+  "wall_seconds": 18.17530025000451
+}

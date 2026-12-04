@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "families": [
+    "shifted_gaussian",
+    "gaussian_mixture"
+  ],
+  "sizes": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "cost_divisor": 64.0,
+  "sample_count": 40,
+  "taus": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "target_budgets": [
+    [
+      0.0001,
+      0.0001
+    ],
+    [
+      0.001,
+      0.001
+    ],
+    [
+      0.01,
+      0.01
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.001,
+      0.01
+    ],
+    [
+      0.01,
+      0.001
+    ],
+    [
+      0.01,
+      0.1
+    ],
+    [
+      0.1,
+      0.01
+    ]
+  ],
+  "calibration_rtol": 0.0001,
+  "calibration_atol": 2e-09,
+  "solver": "CLARABEL",
+  "solver_tolerance": 2e-10,
+  "solver_max_iter": 700,
+  "orientation": "KL(reference || adjusted)",
+  "unit_mass": true,
+  "transport_entropy": 0.0,
+  "calibration_reference_access": false,
+  "reused_source_hashes": {
+    "atoms.py": "305dddeae60fccd303411e35a86408ab6dbd6df9a1d51ace6880207ef1da3351",
+    "solvers.py": "fc14e021b64123be02e0e905d6a3aee2435411840042c13bc5d131597e9a33a1",
+    "reverse_kl_class_ot.py": "a026de306a4e4923c54dfc3c902d8151ae00551a6213cc10c3aaab97e60aa395",
+    "kth_tips2/transport.py": "bf979f2696323f2701104067e47f42d0de12bb51dd3d34fb7abdc889df1f47ec"
+  }
+}

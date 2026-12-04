@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "rows": 44000,
+  "all_original_batches_retained": true,
+  "observations_reconstructed_from_original_paired_streams": true,
+  "saved_radii_independently_recomputed": true,
+  "max_radius_recalculation_difference": 2.220446049250313e-16,
+  "max_clean_kl_reconstruction_difference": 5.551115123125783e-17,
+  "kl_only_feasible": 40100,
+  "historical_penalty_inactive": 40095,
+  "inactive_not_kl_feasible": 0,
+  "feasible_without_inactive_status": 5,
+  "cost_zero_diagonal": true,
+  "cost_nonnegative": true,
+  "max_cost": 0.14459367931699507,
+  "min_off_diagonal_cost": 0.018547696362090305,
+  "maximum_cost_triangle_violation": 0.0076474801297112815,
+  "historical_exact_answers_used": false,
+  "historical_penalty_answers_used_only_for_inactive_status_mapping": true,
+  "optimization_or_production_root_calls": 0,
+  "source_hashes": {
+    "inputs.csv.gz": "1727ea5f90825636141d036ff99fe2a7cafc47bbc6a10ab98469e761efb21429",
+    "geometry.npz": "22bc722f8c39b768fd4cefa8e6b8ec27aef264884da83300d6307242a7529ac2",
+    "paired_label_streams.npz": "71b923c38d9f6af523696aed3b342fc85a2500f4b1f21017227996b7c610d54a",
+    "comparison/penalty_raw.csv.gz": "8dc5b3e644476a41e23387b6b8237c91891a5e766d91b10b8f0b6c1db8cbbea5"
+  },
+  "output_hashes": {
+    "inactive_kl_key_mapping.csv": "81ea4636f7962c22eeef033b1e8cf77f75cc73297838ad4804472ca8a37cfc4c",
+    "inactive_boundary_cases.csv": "502d035f5f817feb155b8a91fe59820f8f0dae79ee6e4379dbe22cd04aaae019"
+  },
+  "script_sha256": "9606e983d14b2bb61a63570b6a0b93e23d973f0810181e50b991467fbc3ba973"
+}

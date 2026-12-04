@@ -1,0 +1,37 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.14.2",
+  "numpy": "2.4.1",
+  "scipy": "1.17.0",
+  "cvxpy": "1.8.1",
+  "clarabel": "0.11.1",
+  "POT": "0.9.6.post1",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/Users/yzh/miniconda3/envs/sot/lib/libopenblasp-r0.3.30.dylib",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "neoversen1"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "/Users/yzh/miniconda3/envs/sot/lib/python3.14/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "final_experiment_source_hashes": {
+    "1.5_solver_scaling.py": "8521258e3b9d3c83744ffc8490e02696576558c09082d973decaee2a193a1aaa",
+    "solver_scaling_core.py": "2db841bb45e6199c6c437cf7d662b92e1aa65f1dfc2a5b14ca3e909626697e39",
+    "plot_solver_scaling.py": "9e3930ecac87878897d76a1b988076fa61b4ea432d9e788ad7edd585f43ba7b6",
+    "validate_solver_scaling.py": "711fadce3ba153434a7e09fa0e6ae4d93b3f1269ea261f7605faee8c812ec741"
+  },
+  "numerical_protocol": "CVXPY with common equality preconditioning; unscaled fallback; extended unscaled fallback. All formal retries included."
+}

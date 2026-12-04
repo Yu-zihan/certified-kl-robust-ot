@@ -1,0 +1,134 @@
+{
+  "purpose": "Post-run documentation of unchanged production attempt configurations; not a change to the experiment",
+  "frozen_protocol_path": "controlled/protocol.json",
+  "frozen_protocol_sha256": "7e9594905d955432560b47e492369ac299bddee5af84178b2755b4ae880a3d9e",
+  "frozen_protocol_not_modified": true,
+  "source_sha256": {
+    "controlled/compute.py": "c6298944313f1b7de310af8ea35571e8cecc09e4964fb3f62c1c2cdc468d1150",
+    "repository/experiments/cifar_batch_audit/cifar10n/compute.py": "27fe68e8ca75628b6a456a00abbf630144f9d65cf3ab5e349eb2fc241a35137b",
+    "repository/src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+    "scaling/compute.py": "49ade8014b412a813ad6ed7ad71c1e1ca80c9f5769d22a8c5350cd6d16b5bc2d",
+    "scaling/repository/src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613"
+  },
+  "controlled": {
+    "production_class": "ReverseKLClassOT",
+    "caller": "repository/experiments/cifar_batch_audit/cifar10n/compute.py:pipeline",
+    "allow_zero_target": true,
+    "protocol_exact_retries_field": [
+      {},
+      {
+        "max_step_fraction": 0.9
+      },
+      {
+        "equilibrate_enable": false
+      }
+    ],
+    "actual_attempt_configurations": [
+      {},
+      {
+        "max_step_fraction": 0.9
+      },
+      {
+        "equilibrate_enable": false
+      },
+      {
+        "max_step_fraction": 0.8
+      }
+    ],
+    "maximum_attempts_per_exact_query": 4,
+    "maximum_retries_after_initial_attempt": 3,
+    "explanation": "prepare() serialized imported EXACT_RETRIES, the three base attempt configurations. The unchanged production pipeline constructs ReverseKLClassOT with allow_zero_target=True; exact() therefore uses ZERO_TARGET_RETRIES, including its existing fourth configuration. This is documentation of the actual frozen code, not a newly added fallback.",
+    "actual_timed_record_check": {
+      "rows": 396000,
+      "maximum_retries": 0,
+      "sum_retries": 0,
+      "solver_calls": 148848,
+      "files": [
+        {
+          "path": "controlled/raw/block_00_full.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 44000
+        },
+        {
+          "path": "controlled/raw/block_00_screen.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 3680
+        },
+        {
+          "path": "controlled/raw/block_00_sharp.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 1936
+        },
+        {
+          "path": "controlled/raw/block_01_full.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 44000
+        },
+        {
+          "path": "controlled/raw/block_01_screen.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 3680
+        },
+        {
+          "path": "controlled/raw/block_01_sharp.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 1936
+        },
+        {
+          "path": "controlled/raw/block_02_full.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 44000
+        },
+        {
+          "path": "controlled/raw/block_02_screen.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 3680
+        },
+        {
+          "path": "controlled/raw/block_02_sharp.csv.gz",
+          "rows": 44000,
+          "maximum_retries": 0,
+          "sum_retries": 0,
+          "solver_calls": 1936
+        }
+      ],
+      "effect": "No controlled formal query used any retry; the distinction does not change recorded runtimes, decisions, acceptance or method fairness."
+    }
+  },
+  "scaling": {
+    "production_class": "TwoSidedExact",
+    "positive_nominal_source_and_target_required": true,
+    "allow_zero_target_option_present": false,
+    "actual_attempt_configurations": [
+      {},
+      {
+        "max_step_fraction": 0.9
+      },
+      {
+        "equilibrate_enable": false
+      }
+    ],
+    "maximum_attempts_per_query": 3,
+    "maximum_retries_after_initial_attempt": 2,
+    "explanation": "The scaling driver constructs TwoSidedExact(C,a,b) with default retries=EXACT_RETRIES. Its constructor rejects nonpositive target nominal masses and does not select the one-sided ZERO_TARGET_RETRIES path."
+  },
+  "solver_core_or_timing_changed": false,
+  "reoptimization_calls": 0,
+  "addendum_script_sha256": "e1575d9f325403802f91dff42f28be74bf38bd04b906a24932555c2c6523d491"
+}

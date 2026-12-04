@@ -1,0 +1,11 @@
+{
+  "suite": "size_scan",
+  "method": "lp",
+  "block": 1,
+  "completed": 4000,
+  "expected": 4000,
+  "accepted": 4000,
+  "unresolved": 0,
+  "measured_seconds": 2.630975423788186,
+  "wall_seconds": 3.205132666043937
+}

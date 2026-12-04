@@ -1,0 +1,15 @@
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{figure/figure_solver_scaling_full_control.pdf}
+    \caption{Runtime scaling of balanced OT and directly constrained reverse-KL ROT.
+Both marginals have $K$ support points; the ROT budgets are fixed at $\rho_s=\rho_t=0.01$.
+OT (POT) uses network simplex; OT (CVXPY) and ROT (CVXPY) are solved through CVXPY using the same numerical backend.
+Lines show median wall-clock time and bands show the interquartile range across 5 seeds,
+after taking the median of repeated fresh solves within each seed.
+Timing includes model construction, compilation, solving, retries, and numerical verification;
+point-cloud and cost-matrix generation are excluded. All methods use the same instance and cost matrix.
+All plotted groups contain verified results for every seed. Additional numerical retries were used for initially unverified solves; their elapsed times, including the initial unsuccessful attempts, are included in the reported times.
+All accepted solutions satisfy an independently checked primal--dual gap of at most $2\times10^{-7}$;
+numerical backend settings and retry allowances are reported in the experiment configuration.}
+    \label{fig:solver-scaling-control}
+\end{figure}

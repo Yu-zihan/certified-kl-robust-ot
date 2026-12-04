@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "cases": 44000,
+  "blocks": 3,
+  "timed_method_calls": 396000,
+  "standalone_calls": 44000,
+  "formal_files": 9,
+  "source_unchanged": true,
+  "protocol_sha256": "7e9594905d955432560b47e492369ac299bddee5af84178b2755b4ae880a3d9e"
+}

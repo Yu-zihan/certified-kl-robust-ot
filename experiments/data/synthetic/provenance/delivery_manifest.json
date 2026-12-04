@@ -1,0 +1,15 @@
+{
+  "archive": "validity_figures_and_data.zip",
+  "bytes": 8872254,
+  "sha256": "e3722a379329a904ad7806f79d2e99ebf59b76ea10c479f9223c87da04319a6f",
+  "full_run_complete": true,
+  "all_numerical_checks_passed": true,
+  "displayed_reference": "single accepted Exact value",
+  "design_records": 13000,
+  "unique_conditions": 12000,
+  "checkable_records": 12989,
+  "reference_unaccepted": 11,
+  "lp_violations": 0,
+  "sinkhorn_violations": 0,
+  "maximum_raw_violation": 0.0
+}

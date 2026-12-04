@@ -1,0 +1,32 @@
+{
+  "calibration_kl_reconstructed": 21960,
+  "cases": 10980,
+  "distinct_test_image_batches": 3660,
+  "guarantee": "Empirical real-noise coverage only; no finite-sample confidence guarantee",
+  "h": 0.01139140189827728,
+  "histograms_reconstructed": 10980,
+  "input_hashes": {
+    "calibration_kl.csv.gz": "99f86dd32997e8492f6de63c7d7ce763fce06a408cd259646b8821214cc69e21",
+    "geometry.npz": "1a165f98d106cf8faef0001bec7f13047ecd11eb7f40f6a99f2812b6f69428b2",
+    "inputs.csv.gz": "f58c2f7f366dff2283781647c9fb4f739dbd53e72fe9cfd8d1e0d99ca3067390",
+    "radii.csv": "e6ac6c5dd8cfb4106e4716181a9368c0f3b9f32f17cba8c580db609cdea9156e"
+  },
+  "passed": true,
+  "protected_historical_files": {
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/data/human_labels.npz": "be0540029bef4278fb52f58861a17d2a78068f9b4329d6f126b354c01dfab2cf",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/calibration_batch_ids.npz": "56f146444103300419de99ee2ebc75998c9d1f436a7e013bb76733a84680b4e7",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/calibration_kl.csv.gz": "2ffecb580ed75b0374646f7cf078d744a62cb273b938da04cdd20d91f02db548",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/geometry.npz": "1a165f98d106cf8faef0001bec7f13047ecd11eb7f40f6a99f2812b6f69428b2",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/inputs.csv.gz": "f4ab53f9a2f22a00e45e3452c712d2258565c73dd34557b97d32e123194b8bed",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/protocol.json": "b91f14d7536306885bb6162b5f977b81440aa64d65cff9468855b5350396f926",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/radii.csv": "176134926decfb3897822372b393e605832fd219b03402a817550c40bf540b00",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/split_ids.npz": "6cd8d39a8634bbc82491d7171f0197775f53cb83eb32a7d86cdd51cce01f1364",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/test_batch_ids.npz": "a20640534e70701388af04b4021f5af4c09c8917cd05cfc13ae34bd196555451",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/validation_batch_ids.npz": "51e8c016dbc7b67a9b7d0b6cbac95aaaea5007a4134839f6487cb987e7f89c87",
+    "/Users/yzh/Desktop/Code/Python/lv_paper_release/experiments/cifar_batch_audit/cifar10n/results/validation_threshold.csv": "39bedf8cf454215672d1379d0c7805c0b51b2df7bc4b592d99f4fb485d5383f0"
+  },
+  "radii_unchanged": true,
+  "role_overlap": 0,
+  "synthetic_labels_generated": 0,
+  "validation_batches_reconstructed": 300
+}

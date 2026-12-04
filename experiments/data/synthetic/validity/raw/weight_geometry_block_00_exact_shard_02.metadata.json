@@ -1,0 +1,41 @@
+{
+  "suite": "weight_geometry",
+  "method": "exact",
+  "block": 0,
+  "shard": 2,
+  "shards": 8,
+  "expected": 1125,
+  "completed": 1125,
+  "accepted": 1122,
+  "unresolved": 3,
+  "runtime_seconds": 65.62116061867034,
+  "construction_seconds": 0.054391538607887924,
+  "wall_seconds": 66.43904508301057,
+  "input_query_order_sha256": "031af1d263289551dd1333785bea27f2e2c2b23a3a14571b50e0f0ada9c73e4c",
+  "actual_lv_module": "/Users/yzh/Desktop/Code/Python/LV/validity_experiment_20261021/repository/src/lv.py",
+  "source_sha256": {
+    "src/__init__.py": "1cb576522ee734d6c2132828de99eb8a3dc55de3b3936e18d62be2b17d47a182",
+    "src/atoms.py": "32d15a4fad2bafae9b061cc4c77ae1cfd6258d097365547f554974b3efb0394e",
+    "src/calibration.py": "e11128988759478ec068f94aba8f18f3ec14ff1668822a0a9c003157f74a2cd1",
+    "src/entropic.py": "736835a6a2759805e95ed13851d3658524e84597c0148b40767ea7c73892509f",
+    "src/lv.py": "4ea0d58b5c14ee67a7f9b7ee96482a249801382e90a8f291fbad70f36b8a1a6d",
+    "src/penalized.py": "b3e5c5ddfbe06fdaab69f68ec561ed214593a44dd37d934c26ba1ad47b61682f",
+    "src/reference.py": "5e5d070734b97fbacad624b9011e9704b82f2b6bf5491980f05a50091c475613",
+    "src/screening.py": "f2adb51eb2c8021b9decc1f07b69a997b47111c51f8899e7de5db5078729a958",
+    "src/transport.py": "e768dfdbabd24ef59c8b6d562f45f052d6301db48318db88e1723cd1d4bce6a9"
+  },
+  "driver_sha256": "61fd675e5c8c3ea0dbf4a9740b0c0a537cc0b77fe97d3a603b7958108b1c55e0",
+  "inner_cache": {
+    "hits": 0,
+    "misses": 0,
+    "maxsize": 4096,
+    "currsize": 0
+  },
+  "outer_cache": {
+    "hits": 0,
+    "misses": 0,
+    "maxsize": 4096,
+    "currsize": 0
+  },
+  "raw_sha256": "3701f2952d418204dc875700469ccc8fe5efe3ca2f72359c9ff9ad2be888a097"
+}

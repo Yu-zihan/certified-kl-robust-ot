@@ -1,0 +1,4 @@
+annotation,cases,shifted,null,alarms,detection_rate,false_alarm_rate,empirical_coverage,exact_unresolved
+aggre_label,3660,2400,1260,1436,0.5983333333333334,0.0,0.9549180327868853,0
+random_label1,3660,2400,1260,990,0.4125,0.0,0.9510928961748634,0
+worse_label,3660,2400,1260,0,0.0,0.0,0.9437158469945355,0
