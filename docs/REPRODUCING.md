@@ -3,6 +3,16 @@
 Run commands from the release root after installing `requirements.txt`.
 The `python` command below refers to that environment.
 
+Run the test suite with `python -m unittest discover -s tests -v`. The saved
+experiment workflows use the frozen inputs and require no image or model
+download.
+
+For the core library alone, `python -m pip install -e .` installs NumPy, SciPy
+and POT on Python 3.10 or newer. Add the `reference` extra with
+`python -m pip install -e '.[reference]'` for direct KL reference solves. The
+wheel contains the `src` core package. Run the experiment commands from this
+complete source distribution to access the experiment scripts and frozen data.
+
 ## Three workflows
 
 | Workflow | Command pattern | What it does |

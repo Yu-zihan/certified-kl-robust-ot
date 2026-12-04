@@ -15,37 +15,21 @@ records used for comparison.
 
 ## Quick start
 
-Run all commands from this directory. Use Python 3.11 or newer for the pinned
-experiment dependencies in `requirements.txt`.
+Open a terminal in this folder. With Python 3.11 or newer, run these three
+commands to install the packages and try a small example.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-
-# Try the small worked examples.
-python -m examples.run
-
-# Run the numerical and entry-point tests.
-python -m unittest discover -s tests -v
-
-# Check all five saved experiment archives without new optimization solves.
-python run_all.py
-
-# Generate the paper experiment plots and the simplex illustration.
-python run_all.py --action plots --out run_outputs/paper_plots
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m examples.run
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate`.
-The saved-input workflows require no image or model download.
+The example prints lower and upper transport bounds for sample data.
+On Windows, use `py -3` for `python3` and `.\.venv\Scripts\python.exe` for
+`.venv/bin/python`.
 
-For the core library alone, `python -m pip install -e .` installs NumPy, SciPy
-and POT; its package metadata permits Python 3.10 or newer. Direct KL reference
-solves additionally need `python -m pip install -e '.[reference]'`.
-For the complete experiments and plotting, use the pinned requirements above.
-The installable wheel contains the `src` core package. Run experiment commands
-from this complete source distribution, which also includes the frozen data,
-examples and tests.
+For tests, paper figures, and full experiments, see the
+[reproduction guide](docs/REPRODUCING.md).
 
 ## Directory guide
 
