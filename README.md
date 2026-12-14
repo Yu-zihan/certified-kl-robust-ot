@@ -107,9 +107,8 @@ Saved timings belong to the historical runs identified by the archive manifests.
 New runs record their own source and input hashes, options, and environment.
 Compare timings within the same protocol and environment.
 
-## Citation and licenses
+## Licenses
 
-Use [CITATION.cff](CITATION.cff) for the existing software citation metadata.
 The contributed code is MIT licensed. Third-party annotations retain their own
 terms, including the CIFAR-10N attribution and CC BY-NC 4.0 statement in
 [DATA_LICENSES.md](DATA_LICENSES.md).
