@@ -1,0 +1,2 @@
+# Preserve the bytes covered by the frozen experiment manifests.
+experiments/data/** -text

@@ -34,7 +34,7 @@ For tests, paper figures, and full experiments, see the
 ## Directory guide
 
 ```text
-lv-paper-release/
+certified-kl-robust-ot/
 ├── README.md                 # Start here
 ├── docs/
 │   ├── REPRODUCING.md         # Commands, workloads, figure and data map
@@ -90,11 +90,11 @@ run` and a separate, empty `--out` directory:
 
 ```bash
 # Small workflow check; this is a partial workload, not a paper result.
-python -m experiments.synthetic_intervals.run --action run \
+.venv/bin/python -m experiments.synthetic_intervals.run --action run \
   --limit 25 --blocks 1 --out run_outputs/synthetic_small
 
 # Check the newly computed results.
-python -m experiments.synthetic_intervals.run --action check \
+.venv/bin/python -m experiments.synthetic_intervals.run --action check \
   --data run_outputs/synthetic_small
 ```
 
