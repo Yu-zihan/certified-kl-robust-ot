@@ -1,27 +1,30 @@
 # Reproducing the experiments
 
-Run commands from the repository folder after completing the
-[Quick start](../README.md#quick-start). The commands use the Python in `.venv`.
-On Windows, replace `.venv/bin/python` with `.\.venv\Scripts\python.exe` and
-combine continued commands into one line without the trailing `\` characters.
+Follow the [Quick start](../README.md#quick-start) to set up **Conda or venv**
+and install the pinned experiment dependencies. Run all commands from the
+repository root with that environment active. In a new terminal, run
+`conda activate klrot` or repeat the [venv activation step](../README.md#python-venv).
+You can check which interpreter is active with `python -c "import sys; print(sys.executable)"`.
 
-Run the test suite with `.venv/bin/python -m unittest discover -s tests -v`. The saved
-experiment workflows use the frozen inputs and require no image or model
-download.
+The paper experiments use frozen inputs and require no image or model download.
+To run the test suite, use the following command.
 
-For the core library alone, `.venv/bin/python -m pip install -e .` installs NumPy, SciPy
-and POT on Python 3.10 or newer. Add the `reference` extra with
-`.venv/bin/python -m pip install -e '.[reference]'` for direct KL reference solves. The
-wheel contains the `src` core package. Run the experiment commands from this
-complete source distribution to access the experiment scripts and frozen data.
+```bash
+python -m unittest discover -s tests -v
+```
+
+For the core library alone, `python -m pip install -e .` installs NumPy, SciPy
+and POT on Python 3.10 or newer. Use `python -m pip install -e ".[reference]"`
+to include direct KL reference solves. The wheel contains the `src` core
+package. The experiment scripts and frozen data are in the full repository.
 
 ## Three workflows
 
 | Workflow | Command pattern | What it does |
 | --- | --- | --- |
-| Saved-result check | `.venv/bin/python run_all.py` | Reads saved inputs, results, tolerances and hashes; performs no new optimization solves |
-| Plot regeneration | `.venv/bin/python run_all.py --action plots --out run_outputs/paper_plots` | Draws experimental figures from saved results and recomputes the small simplex illustration |
-| Fresh computation | `.venv/bin/python run_all.py --action run --out run_outputs/all_new` | Runs the current numerical implementation on the experiment workloads |
+| Saved-result check | `python run_all.py` | Verifies saved inputs, results, tolerances and hashes without new solves |
+| Plot regeneration | `python run_all.py --action plots --out run_outputs/paper_plots` | Draws experimental figures from saved results and recomputes the small simplex illustration |
+| Fresh computation | `python run_all.py --action run --out run_outputs/all_new` | Runs the current numerical implementation on the experiment workloads |
 
 Fresh computation and plotting require a new or empty output directory. Keep
 new output under `run_outputs/`, which is ignored by Git. The experiment entry
@@ -59,7 +62,7 @@ regeneration entry point in this distribution.
 ## Check the saved evidence
 
 ```bash
-.venv/bin/python run_all.py
+python run_all.py
 ```
 
 This runs the five paper experiment checkers. They validate saved records and
@@ -69,12 +72,12 @@ check command below.
 Individual studies can be checked separately:
 
 ```bash
-.venv/bin/python -m experiments.comparison_scaling.run --action check
-.venv/bin/python -m experiments.solver_scaling.run --action check
-.venv/bin/python -m experiments.penalty_calibration.run --action check
-.venv/bin/python -m experiments.synthetic_intervals.run --action check
-.venv/bin/python -m experiments.cifar10_controlled.run --action check
-.venv/bin/python -m experiments.cifar10n_human.run --action check
+python -m experiments.comparison_scaling.run --action check
+python -m experiments.solver_scaling.run --action check
+python -m experiments.penalty_calibration.run --action check
+python -m experiments.synthetic_intervals.run --action check
+python -m experiments.cifar10_controlled.run --action check
+python -m experiments.cifar10n_human.run --action check
 ```
 
 The frozen workloads contain:
@@ -125,18 +128,16 @@ The frozen workloads contain:
 ## Regenerate plots
 
 ```bash
-.venv/bin/python run_all.py --action plots --out run_outputs/paper_plots
+python run_all.py --action plots --out run_outputs/paper_plots
 ```
 
 This creates one subdirectory per experiment and a `simplex/` directory.
 For a single experiment, use its dedicated plotting entry point:
 
 ```bash
-.venv/bin/python -m experiments.comparison_scaling.plot \
-  --data experiments/data/intro/comparison_scaling \
-  --out run_outputs/comparison_plots
-.venv/bin/python -m experiments.synthetic_intervals.plot --out run_outputs/synthetic_plots
-.venv/bin/python -m examples.plot_lv_simplex --out run_outputs/simplex
+python -m experiments.comparison_scaling.plot --data experiments/data/intro/comparison_scaling --out run_outputs/comparison_plots
+python -m experiments.synthetic_intervals.plot --out run_outputs/synthetic_plots
+python -m examples.plot_lv_simplex --out run_outputs/simplex
 ```
 
 Replace `synthetic_intervals` with another experiment name from the table to
@@ -148,23 +149,17 @@ result directory. Historical plots use the saved measurements.
 These commands check the computation workflow with partial workloads:
 
 ```bash
-.venv/bin/python -m experiments.comparison_scaling.run --action run \
-  --limit 1 --out run_outputs/comparison_small
+python -m experiments.comparison_scaling.run --action run --limit 1 --out run_outputs/comparison_small
 
-.venv/bin/python -m experiments.solver_scaling.run --action run \
-  --limit 1 --out run_outputs/scaling_small
+python -m experiments.solver_scaling.run --action run --limit 1 --out run_outputs/scaling_small
 
-.venv/bin/python -m experiments.penalty_calibration.run --action run \
-  --limit 1 --out run_outputs/penalty_small
+python -m experiments.penalty_calibration.run --action run --limit 1 --out run_outputs/penalty_small
 
-.venv/bin/python -m experiments.synthetic_intervals.run --action run \
-  --limit 25 --blocks 1 --out run_outputs/synthetic_small
+python -m experiments.synthetic_intervals.run --action run --limit 25 --blocks 1 --out run_outputs/synthetic_small
 
-.venv/bin/python -m experiments.cifar10_controlled.run --action run \
-  --limit 10 --blocks 1 --out run_outputs/controlled_small
+python -m experiments.cifar10_controlled.run --action run --limit 10 --blocks 1 --out run_outputs/controlled_small
 
-.venv/bin/python -m experiments.cifar10n_human.run --action run \
-  --limit 10 --blocks 1 --out run_outputs/human_small
+python -m experiments.cifar10n_human.run --action run --limit 10 --blocks 1 --out run_outputs/human_small
 ```
 
 `--limit` selects a partial workload for the cumulative timing study, the first
@@ -177,10 +172,8 @@ workloads.
 Check and plot a completed new run with the same experiment's entry points:
 
 ```bash
-.venv/bin/python -m experiments.synthetic_intervals.run --action check \
-  --data run_outputs/synthetic_small
-.venv/bin/python -m experiments.synthetic_intervals.plot \
-  --data run_outputs/synthetic_small --out run_outputs/synthetic_small_plots
+python -m experiments.synthetic_intervals.run --action check --data run_outputs/synthetic_small
+python -m experiments.synthetic_intervals.plot --data run_outputs/synthetic_small --out run_outputs/synthetic_small_plots
 ```
 
 New computations save study-specific configuration and results. The synthetic
@@ -194,7 +187,7 @@ according to the study's protocol.
 ## Run the full workload
 
 ```bash
-.venv/bin/python run_all.py --action run --out run_outputs/all_new
+python run_all.py --action run --out run_outputs/all_new
 ```
 
 This invokes the five paper study modules with their default workloads. The
@@ -202,8 +195,7 @@ timing benchmark and conic reference solves can take considerable time. To run
 one full study, use its own module.
 
 ```bash
-.venv/bin/python -m experiments.synthetic_intervals.run --action run \
-  --out run_outputs/synthetic_full
+python -m experiments.synthetic_intervals.run --action run --out run_outputs/synthetic_full
 ```
 
 Synthetic and CIFAR runs reuse the supplied frozen observations and geometry;
@@ -224,8 +216,8 @@ To extract new caches separately, install the optional feature dependencies and
 inspect the command before running:
 
 ```bash
-.venv/bin/python -m pip install -e '.[features]'
-.venv/bin/python -m experiments.prepare_features --help
+python -m pip install -e ".[features]"
+python -m experiments.prepare_features --help
 ```
 
 The extractor requires a data root and an empty output directory. Downloads are
