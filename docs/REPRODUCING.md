@@ -1,13 +1,8 @@
 # Reproducing the experiments
 
-Follow the [Quick start](../README.md#quick-start) to set up **Conda or venv**
-and install the pinned experiment dependencies. Run all commands from the
-repository root with that environment active. In a new terminal, run
-`conda activate klrot` or repeat the [venv activation step](../README.md#python-venv).
-You can check which interpreter is active with `python -c "import sys; print(sys.executable)"`.
-
-The paper experiments use frozen inputs and require no image or model download.
-To run the test suite, use the following command.
+Install the [pinned dependencies](../requirements.txt) as shown in the
+[Quick start](../README.md#quick-start). Conda and venv both work.
+Run the test suite from the repository root.
 
 ```bash
 python -m unittest discover -s tests -v

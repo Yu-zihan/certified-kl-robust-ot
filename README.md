@@ -15,63 +15,16 @@ records used for comparison.
 
 ## Quick start
 
-The paper experiments require Python 3.11 or newer. We recommend Python 3.13.
-You can run them on a CPU using the included data, without downloading CIFAR
-images or model weights.
-
-If you already have the repository, open a terminal in its root folder.
-Otherwise, clone it first.
-
-```bash
-git clone https://github.com/Yu-zihan/certified-kl-robust-ot.git
-cd certified-kl-robust-ot
-```
-
-Choose **one** of the following ways to create and activate an environment.
-
-### Conda
-
-Use a terminal where Conda is available, such as Anaconda Prompt on Windows.
-
-```bash
-conda create -n klrot python=3.13 pip -y
-conda activate klrot
-```
-
-### Python venv
-
-These commands assume Python 3.13 is installed. Adjust the version if you
-use another supported Python release.
-
-On macOS or Linux, use Bash or Zsh.
-
-```bash
-python3.13 -m venv .venv
-source .venv/bin/activate
-```
-
-On Windows, use PowerShell.
-
-```powershell
-py -3.13 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-In Windows Command Prompt, use `.\.venv\Scripts\activate.bat` for activation.
-
-### Install and run the example
-
-Run both commands in the environment you just activated.
+The paper experiments require Python 3.11 or newer (3.13 recommended).
+From the repository root, install the dependencies and run the example.
 
 ```bash
 python -m pip install -r requirements.txt
 python -m examples.run
 ```
 
-The example prints lower and upper transport bounds for sample data. In a new
-terminal, return to the repository and repeat the activation command for your
-environment. For tests, paper figures, and full experiments, see the
-[reproduction guide](docs/REPRODUCING.md).
+The example prints lower and upper transport bounds. The paper experiments
+run on a CPU using the included data, without downloading images or model weights.
 
 ## Directory guide
 
@@ -126,8 +79,8 @@ For the step-by-step construction and threshold decisions, read
 
 ## Reproduce experiments
 
-With the environment active, run `python run_all.py` to check the saved results
-for all five studies. This command performs no new solves.
+Run `python run_all.py` to verify the saved results for all five studies
+without running new solves.
 
 To try a small fresh computation, run the following commands with a new or
 empty output directory. The example uses 25 conditions per synthetic suite.
